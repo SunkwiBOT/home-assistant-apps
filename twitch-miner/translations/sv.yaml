@@ -1,0 +1,34 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Lösenord för översikten"
+    description: >-
+      Obligatoriskt, 12 tecken eller fler. Loggar in direkt på översikten
+      (via den valfria webbgränssnittsporten, eller ett skript som anropar
+      API:et med det). Med "Hoppa över lösenord för ingress" på frågar Home
+      Assistants ingress aldrig efter det.
+  MINER_INGRESS_TRUST:
+    name: "Hoppa över lösenord för ingress"
+    description: >-
+      På: en förfrågan som når översikten via Home Assistants ingress
+      (posten i sidopanelen, eller "Öppna webbgränssnitt"), loggar in som
+      den som redan är inloggad i Home Assistant, utan separat lösenord. Av
+      som standard. Gäller aldrig den valfria webbgränssnittsporten ovan,
+      eller något annat sätt att nå tillägget: de kräver fortfarande
+      lösenordet för översikten.
+  MINER_ALLOWED_HOSTS:
+    name: "Extra värdnamn"
+    description: >-
+      Kommaseparerade värdnamn som en webbläsare också får nå
+      webbgränssnittsporten på, utöver IP-adresser och namn som slutar på
+      .local, .home.arpa eller .internal (alltid tillåtna). Behövs bara med
+      den porten på, för ett namn som homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Erbjud integrationen till Home Assistant"
+    description: >-
+      På som standard: vid varje start erbjuder appen Home Assistant
+      Twitch Miner-integrationen, med en skrivskyddad token som den skapar
+      för den i Appinställningar › Säkerhet & proxy › Lokalt API. Stäng av
+      det om den token har återkallats med avsikt, annars skapar appen en
+      ny vid nästa start.
+network:
+  8080/tcp: "Webbgränssnitt (behövs inte med ingress)"

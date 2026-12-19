@@ -1,0 +1,17 @@
+configuration:
+  miner_url:
+    name: "挖礦器位址"
+    description: >-
+      你從這個網路開啟 Kick Miner 儀表板所用的位址，例如
+      http://192.168.1.10:8080 或 https://miner.example.com。子路徑會被
+      保留（https://example.com/miner/）。
+  verify_tls:
+    name: "檢查 HTTPS 憑證"
+    description: >-
+      預設開啟。僅當 https:// 位址的憑證為自我簽署時才關閉它。
+  forward_ha_user:
+    name: "透過 Home Assistant 略過挖礦器密碼"
+    description: >-
+      預設關閉。開啟：挖礦器會以你的 Home Assistant 使用者身分為你登入，
+      不需要它自己的密碼。需要依文件所示設定挖礦器的 MINER_AUTH_HEADER、
+      MINER_PROXY_NETWORKS 與 MINER_AUTH_USERS。

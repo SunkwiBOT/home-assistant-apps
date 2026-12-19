@@ -1,0 +1,35 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Palavra-passe do painel"
+    description: >-
+      Obrigatória, 12 carateres ou mais. Inicia sessão diretamente no painel
+      (pela porta opcional da interface web, ou qualquer script que chame a
+      API com ela). Com "Ignorar palavra-passe para o ingress" ativado, o
+      ingress do Home Assistant nunca a pede.
+  MINER_INGRESS_TRUST:
+    name: "Ignorar palavra-passe para o ingress"
+    description: >-
+      Ativado: um pedido que chega ao painel pelo ingress do Home Assistant
+      (a entrada na barra lateral, ou "Abrir interface web"), inicia sessão
+      como quem já tem sessão iniciada no Home Assistant, sem palavra-passe
+      separada. Desativado por predefinição. Nunca se aplica à porta
+      opcional da interface web acima, nem a qualquer outra forma de aceder
+      à app: essas continuam a exigir a palavra-passe do painel.
+  MINER_ALLOWED_HOSTS:
+    name: "Nomes de anfitrião adicionais"
+    description: >-
+      Nomes de anfitrião separados por vírgulas através dos quais um
+      navegador também pode aceder à porta da interface web, além de
+      endereços IP e nomes terminados em .local, .home.arpa ou .internal
+      (sempre permitidos). Necessário apenas com essa porta ativada, para um
+      nome como homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Propor a integração ao Home Assistant"
+    description: >-
+      Ativado por predefinição: a cada arranque, a aplicação propõe a
+      integração Kick Miner ao Home Assistant, com um token só de leitura
+      que cria para ela em Definições da aplicação › Segurança & proxy ›
+      API local. Desative-o se esse token foi revogado de propósito; caso
+      contrário, a aplicação cria um novo no arranque seguinte.
+network:
+  8080/tcp: "Interface web (desnecessária com ingress)"

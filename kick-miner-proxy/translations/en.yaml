@@ -1,0 +1,19 @@
+configuration:
+  miner_url:
+    name: "Miner address"
+    description: >-
+      The address you open Kick Miner's dashboard at from this network, like
+      http://192.168.1.10:8080 or https://miner.example.com. A sub-path is
+      kept (https://example.com/miner/).
+  verify_tls:
+    name: "Check the HTTPS certificate"
+    description: >-
+      On by default. Turn it off only for an https:// address whose
+      certificate is self-signed.
+  forward_ha_user:
+    name: "Skip the miner password through Home Assistant"
+    description: >-
+      Off by default. On: the miner signs you in as your Home Assistant user,
+      with no password of its own. Needs the miner's MINER_AUTH_HEADER,
+      MINER_PROXY_NETWORKS and MINER_AUTH_USERS set as the documentation
+      shows.

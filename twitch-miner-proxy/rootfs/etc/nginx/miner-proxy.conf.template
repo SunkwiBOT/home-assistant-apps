@@ -1,0 +1,103 @@
+map $http_upgrade $connection_upgrade {
+    default upgrade;
+    "" close;
+}
+
+# ! The miner refuses a websocket whose `Origin` does not match the `Host` it
+# receives, and this proxy sends the miner's own host. Only an `Origin` naming
+# the very host the browser asked Home Assistant for (the ingress page itself)
+# is rewritten to the miner's origin; any other one reaches the miner as sent,
+# and is refused there.
+map "$http_origin|$http_host" $miner_origin {
+    default $http_origin;
+    "~^https?://([^/|]+)\|\1$" "@ORIGIN@";
+}
+
+# ! Only the miner's own cookie reaches it, never Home Assistant's ingress
+# session nor another app's cookie set on the same origin's Path=/: everything
+# else is dropped rather than merely having `ingress_session` cut out of it.
+# The 8 hex digits are the per-install suffix the miner's own cookie name
+# carries.
+map $http_cookie $miner_cookie {
+    default "";
+    "~(?:^|;\s*)(?<cookie>(?:__Host-)?tm_session_[0-9a-f]{8}=[^;]*)" $cookie;
+}
+
+# ! The miner sets its session cookie on `Path=/`, which on Home Assistant's
+# origin every other ingress app would receive: it is scoped to this app's own
+# ingress path instead, taken from the Supervisor's `X-Ingress-Path` only when
+# well formed (the miner's own rule for it).
+map $http_x_ingress_path $ingress_cookie_path {
+    default "/";
+    "~^/[A-Za-z0-9/_.~-]{1,255}$" $http_x_ingress_path;
+}
+
+server {
+    # ! config.yaml's `ingress_port`.
+    listen 8099 default_server;
+
+    # ! Only Home Assistant's Supervisor (ingress) may connect.
+    allow 172.30.32.2;
+    deny all;
+
+    access_log off;
+    client_max_body_size 1m;
+
+    # ! The miner's name is looked up on each request (a variable in
+    # proxy_pass), never once at start: after Home Assistant restarts, a name
+    # that does not resolve yet (another app still starting, a NAS still
+    # booting) would otherwise stop nginx for good.
+    resolver @RESOLVERS@ valid=30s;
+
+    location / {
+        set $miner @UPSTREAM@;
+        rewrite ^/(.*)$ @PATH@$1 break;
+        proxy_pass $miner;
+        proxy_http_version 1.1;
+        proxy_redirect off;
+
+        proxy_set_header Host $proxy_host;
+        proxy_set_header Origin $miner_origin;
+        proxy_set_header Cookie $miner_cookie;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection $connection_upgrade;
+
+        # ! The Supervisor's ingress headers name the Home Assistant user: never
+        # forwarded as they are, so no miner can ever read them as a sign-in.
+        proxy_set_header X-Remote-User-Id "";
+        proxy_set_header X-Remote-User-Name "";
+        proxy_set_header X-Remote-User-Display-Name "";
+        proxy_set_header X-Remote-User-Groups "";
+        proxy_set_header X-Ingress-Path "";
+        proxy_set_header X-Hass-Source "";
+        proxy_set_header X-Forwarded-Host "";
+        proxy_set_header X-Forwarded-Prefix "";
+        proxy_set_header X-Real-IP "";
+        proxy_set_header Forwarded "";
+        # ! Every request would otherwise share the Supervisor's address as the
+        # visitor's, and a miner without MINER_PUBLIC_URL warns about a proxy.
+        proxy_set_header X-Forwarded-For "";
+        proxy_set_header X-Forwarded-Proto "";
+        # ! Always written by this proxy, never passed on from the browser:
+        # empty (so removed) unless `forward_ha_user` is on, then the user name
+        # the Supervisor itself set for the signed-in Home Assistant user.
+        proxy_set_header X-Home-Assistant-User @HA_USER@;
+        # ! A miner behind its own HTTPS reverse proxy sends HSTS: never applied
+        # to Home Assistant's own host name from inside its panel.
+        proxy_hide_header Strict-Transport-Security;
+        @COOKIE_PATH@
+
+        # ! The live dashboard is a websocket, and server-sent events stream
+        # through too: nothing is held back, and an idle connection stays open
+        # between the miner's own 30-second pings.
+        proxy_buffering off;
+        proxy_cache off;
+        proxy_connect_timeout 10s;
+        proxy_read_timeout 1h;
+        proxy_send_timeout 1h;
+
+        proxy_ssl_server_name on;
+        proxy_ssl_verify @VERIFY@;
+        proxy_ssl_trusted_certificate /etc/ssl/certs/ca-certificates.crt;
+    }
+}

@@ -1,0 +1,33 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Mot de passe du tableau de bord"
+    description: >-
+      Obligatoire, 12 caractères ou plus. Sert à se connecter directement au
+      tableau de bord (par le port d'interface web facultatif, ou depuis un
+      script qui appelle l'API avec). Avec « Pas de mot de passe via
+      l'ingress » activé, l'ingress de Home Assistant ne le demande pas.
+  MINER_INGRESS_TRUST:
+    name: "Pas de mot de passe via l'ingress"
+    description: >-
+      Activé : une requête qui arrive par l'ingress de Home Assistant (l'entrée
+      de la barre latérale, ou « Ouvrir l'interface web ») se connecte avec la
+      session Home Assistant déjà ouverte, sans autre mot de passe. Désactivé
+      par défaut. Ne s'applique jamais au port d'interface web facultatif :
+      il demande toujours le mot de passe du tableau de bord.
+  MINER_ALLOWED_HOSTS:
+    name: "Noms d'hôte supplémentaires"
+    description: >-
+      Noms d'hôte séparés par des virgules qui peuvent aussi joindre le port
+      d'interface web, en plus des adresses IP et des noms finissant par
+      .local, .home.arpa ou .internal (toujours autorisés). Utile seulement
+      avec ce port activé, pour un nom comme homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Proposer l’intégration à Home Assistant"
+    description: >-
+      Activé par défaut : à chaque démarrage, l’app propose l’intégration
+      Kick Miner à Home Assistant, avec un jeton en lecture seule qu’elle
+      crée pour elle dans Paramètres de l’app › Sécurité & proxy › API
+      locale. Désactivez-le si ce jeton a été révoqué exprès, sinon l’app
+      en crée un nouveau au démarrage suivant.
+network:
+  8080/tcp: "Interface web (inutile avec l'ingress)"

@@ -1,0 +1,20 @@
+configuration:
+  miner_url:
+    name: "Dirección del miner"
+    description: >-
+      La dirección en la que abres el panel de Kick Miner desde esta red, como
+      http://192.168.1.10:8080 o https://miner.example.com. Se conserva una
+      subruta (https://example.com/miner/).
+  verify_tls:
+    name: "Verificar el certificado HTTPS"
+    description: >-
+      Activado de forma predeterminada. Desactívalo solo para una dirección
+      https:// cuyo certificado sea autofirmado.
+  forward_ha_user:
+    name: "Omitir la contraseña del miner mediante Home Assistant"
+    description: >-
+      Desactivado de forma predeterminada. Activado: el miner te inicia
+      sesión como tu usuario de Home Assistant, sin contraseña propia.
+      Requiere que MINER_AUTH_HEADER, MINER_PROXY_NETWORKS y
+      MINER_AUTH_USERS del miner estén configurados como muestra la
+      documentación.

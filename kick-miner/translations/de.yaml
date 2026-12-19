@@ -1,0 +1,35 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Dashboard-Passwort"
+    description: >-
+      Erforderlich, mindestens 12 Zeichen. Meldet sich direkt am Dashboard
+      an (über den optionalen Webinterface-Port oder ein Skript, das die
+      API damit aufruft). Mit aktiviertem „Passwort für Ingress
+      überspringen“ fragt Home Assistants Ingress nie danach.
+  MINER_INGRESS_TRUST:
+    name: "Passwort für Ingress überspringen"
+    description: >-
+      Aktiviert: Eine Anfrage, die das Dashboard über Home Assistants
+      Ingress erreicht (Eintrag in der Seitenleiste oder „Web-UI öffnen“),
+      meldet sich als der bereits bei Home Assistant angemeldete Benutzer
+      an, ohne eigenes Passwort. Standardmäßig deaktiviert. Gilt nie für den
+      optionalen Webinterface-Port oben oder jeden anderen Weg zur App:
+      die verlangen weiterhin das Dashboard-Passwort.
+  MINER_ALLOWED_HOSTS:
+    name: "Zusätzliche Hostnamen"
+    description: >-
+      Durch Kommas getrennte Hostnamen, über die ein Browser den
+      Webinterface-Port ebenfalls erreichen darf, zusätzlich zu
+      IP-Adressen und Namen, die auf .local, .home.arpa oder .internal
+      enden (immer erlaubt). Nur nötig, wenn dieser Port aktiviert ist, für
+      einen Namen wie homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Integration in Home Assistant anbieten"
+    description: >-
+      Standardmäßig an: Bei jedem Start bietet die App Home Assistant die
+      Kick Miner-Integration an, mit einem Nur-Lese-Token, das sie dafür
+      unter App-Einstellungen › Sicherheit & Proxy › Lokale API anlegt.
+      Schalten Sie es aus, wenn dieses Token absichtlich widerrufen wurde,
+      sonst legt die App beim nächsten Start ein neues an.
+network:
+  8080/tcp: "Webinterface (bei Ingress nicht nötig)"

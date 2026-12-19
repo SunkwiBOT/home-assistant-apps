@@ -1,0 +1,34 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Mật khẩu bảng điều khiển"
+    description: >-
+      Bắt buộc, từ 12 ký tự trở lên. Đăng nhập trực tiếp vào bảng điều
+      khiển (qua cổng giao diện web tùy chọn, hoặc bất kỳ script nào gọi
+      API bằng mật khẩu này). Khi bật "Bỏ qua mật khẩu cho ingress",
+      ingress của Home Assistant sẽ không bao giờ hỏi nữa.
+  MINER_INGRESS_TRUST:
+    name: "Bỏ qua mật khẩu cho ingress"
+    description: >-
+      Bật: một yêu cầu đến bảng điều khiển qua ingress của Home Assistant
+      (mục trong thanh bên, hoặc "Mở giao diện web") sẽ đăng nhập như người
+      đã đăng nhập Home Assistant, không cần mật khẩu riêng. Tắt theo mặc
+      định. Không bao giờ áp dụng cho cổng giao diện web tùy chọn ở trên,
+      hay bất kỳ cách nào khác để truy cập ứng dụng: những cách đó vẫn cần
+      mật khẩu bảng điều khiển.
+  MINER_ALLOWED_HOSTS:
+    name: "Tên máy chủ bổ sung"
+    description: >-
+      Tên máy chủ cách nhau bằng dấu phẩy mà trình duyệt cũng có thể dùng
+      để truy cập cổng giao diện web, ngoài địa chỉ IP và tên kết thúc bằng
+      .local, .home.arpa hoặc .internal (luôn được phép). Chỉ cần khi bật
+      cổng đó, cho một tên như homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Đề xuất tích hợp cho Home Assistant"
+    description: >-
+      Bật theo mặc định: mỗi lần khởi động, ứng dụng đề xuất tích hợp
+      Twitch Miner cho Home Assistant, kèm một token chỉ đọc mà ứng dụng
+      tạo cho nó trong Cài đặt ứng dụng › Bảo mật & proxy › API cục bộ.
+      Hãy tắt nếu token đó đã được cố ý thu hồi; nếu không, ứng dụng sẽ
+      tạo token mới ở lần khởi động tiếp theo.
+network:
+  8080/tcp: "Giao diện web (không cần khi dùng ingress)"

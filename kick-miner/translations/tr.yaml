@@ -1,0 +1,35 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Panel şifresi"
+    description: >-
+      Zorunlu, 12 karakter veya daha fazla. Panele doğrudan giriş yapar
+      (isteğe bağlı web arayüzü bağlantı noktası üzerinden, veya onunla
+      API'yi çağıran herhangi bir betikten). "Ingress için şifreyi atla"
+      açıkken Home Assistant'ın ingress'i bunu asla sormaz.
+  MINER_INGRESS_TRUST:
+    name: "Ingress için şifreyi atla"
+    description: >-
+      Açık: panele Home Assistant'ın ingress'i üzerinden ulaşan bir istek
+      (kenar çubuğundaki giriş, veya "Web Arayüzünü Aç"), ayrı bir şifre
+      olmadan zaten Home Assistant'ta oturum açmış kişi olarak giriş yapar.
+      Varsayılan olarak kapalı. Yukarıdaki isteğe bağlı web arayüzü
+      bağlantı noktasına veya eklentiye ulaşmanın başka bir yoluna asla
+      uygulanmaz: bunlar hâlâ panel şifresini ister.
+  MINER_ALLOWED_HOSTS:
+    name: "Ek ana bilgisayar adları"
+    description: >-
+      Bir tarayıcının IP adreslerine ve .local, .home.arpa veya .internal
+      ile biten adlara (her zaman izinli) ek olarak web arayüzü bağlantı
+      noktasına da ulaşabileceği, virgülle ayrılmış ana bilgisayar adları.
+      Yalnızca bu bağlantı noktası açıkken, homeassistant.fritz.box gibi
+      bir ad için gereklidir.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Entegrasyonu Home Assistant'a sun"
+    description: >-
+      Varsayılan olarak açık: uygulama her başlatıldığında Home
+      Assistant'a Kick Miner entegrasyonunu, bunun için Uygulama ayarları
+      › Güvenlik & proxy › Yerel API altında oluşturduğu salt okunur bir
+      token ile sunar. Bu token bilerek iptal edildiyse kapatın; aksi
+      halde uygulama bir sonraki başlatmada yenisini oluşturur.
+network:
+  8080/tcp: "Web arayüzü (ingress ile gerekli değil)"

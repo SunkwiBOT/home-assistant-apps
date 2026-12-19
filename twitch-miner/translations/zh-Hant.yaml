@@ -1,0 +1,27 @@
+configuration:
+  MINER_PASSWORD:
+    name: "儀表板密碼"
+    description: >-
+      必填，至少 12 個字元。直接登入儀表板（透過可選的網頁介面連接埠，或
+      任何用它呼叫 API 的指令碼）。開啟「ingress 略過密碼」後，Home
+      Assistant 的 ingress 永遠不會再詢問它。
+  MINER_INGRESS_TRUST:
+    name: "ingress 略過密碼"
+    description: >-
+      開啟：透過 Home Assistant 的 ingress（側邊欄項目，或「開啟網頁
+      介面」）到達儀表板的請求，會以已登入 Home Assistant 的使用者身分
+      登入，不需另外的密碼。預設關閉。此選項對上方可選的網頁介面連接埠，
+      或存取此附加元件的任何其他方式都不生效：那些方式仍需要儀表板密碼。
+  MINER_ALLOWED_HOSTS:
+    name: "額外的主機名稱"
+    description: >-
+      以逗號分隔的主機名稱，瀏覽器也可以透過它們存取網頁介面連接埠，這是
+      在 IP 位址與以 .local、.home.arpa 或 .internal 結尾的名稱（一律
+      允許）之外的補充。僅在該連接埠開啟時才需要，用於類似
+      homeassistant.fritz.box 的名稱。
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "向 Home Assistant 提供整合"
+    description: >-
+      預設開啟：每次啟動時，應用程式都會向 Home Assistant 提供 Twitch Miner 整合，並在 應用程式設定 › 安全性與代理 › 本機 API 中為其建立一個唯讀權杖。如果該權杖是刻意撤銷的，請關閉此項，否則應用程式會在下次啟動時建立新權杖。
+network:
+  8080/tcp: "網頁介面（使用 ingress 時不需要）"

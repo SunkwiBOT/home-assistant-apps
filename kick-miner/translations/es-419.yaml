@@ -1,0 +1,36 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Contraseña del panel"
+    description: >-
+      Obligatoria, 12 caracteres o más. Inicia sesión directamente en el
+      panel (por el puerto opcional de la interfaz web, o cualquier script
+      que llame a la API con ella). Con "Omitir contraseña para ingress"
+      activado, el ingress de Home Assistant nunca la pide.
+  MINER_INGRESS_TRUST:
+    name: "Omitir contraseña para ingress"
+    description: >-
+      Activado: una solicitud que llega al panel por el ingress de Home
+      Assistant (la entrada de la barra lateral, o "Abrir interfaz web"),
+      inicia sesión como quien ya inició sesión en Home Assistant, sin
+      contraseña aparte. Desactivado de forma predeterminada. Nunca aplica
+      al puerto opcional de la interfaz web de arriba, ni a ninguna otra
+      forma de llegar a la aplicación: esas siguen necesitando la contraseña del
+      panel.
+  MINER_ALLOWED_HOSTS:
+    name: "Nombres de host adicionales"
+    description: >-
+      Nombres de host separados por comas por los que un navegador también
+      puede llegar al puerto de la interfaz web, además de direcciones IP y
+      nombres que terminan en .local, .home.arpa o .internal (siempre
+      permitidos). Necesario solo con ese puerto activado, para un nombre
+      como homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Ofrecer la integración a Home Assistant"
+    description: >-
+      Activado de forma predeterminada: en cada inicio, la app ofrece la
+      integración Kick Miner a Home Assistant, con un token de solo
+      lectura que crea para ella en Configuración de la app › Seguridad &
+      proxy › API local. Conviene desactivarlo si ese token se revocó a
+      propósito; si no, la app crea uno nuevo en el siguiente inicio.
+network:
+  8080/tcp: "Interfaz web (no necesaria con ingress)"

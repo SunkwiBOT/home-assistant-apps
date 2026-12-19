@@ -1,0 +1,19 @@
+configuration:
+  miner_url:
+    name: "A miner címe"
+    description: >-
+      A cím, ahol a Kick Miner áttekintését megnyitod ebből a hálózatból,
+      például http://192.168.1.10:8080 vagy https://miner.example.com. Egy
+      alútvonal megmarad (https://example.com/miner/).
+  verify_tls:
+    name: "HTTPS-tanúsítvány ellenőrzése"
+    description: >-
+      Alapértelmezés szerint bekapcsolva. Csak olyan https:// címnél
+      kapcsold ki, amelynek tanúsítványa önaláírt.
+  forward_ha_user:
+    name: "A miner jelszavának kihagyása a Home Assistanton keresztül"
+    description: >-
+      Alapértelmezés szerint kikapcsolva. Bekapcsolva: a miner a Home
+      Assistant-felhasználódként jelentkeztet be, saját jelszó nélkül. Ehhez
+      a miner MINER_AUTH_HEADER, MINER_PROXY_NETWORKS és MINER_AUTH_USERS
+      beállításai szükségesek, ahogy a dokumentáció mutatja.

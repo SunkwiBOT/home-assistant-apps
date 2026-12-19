@@ -1,0 +1,19 @@
+configuration:
+  miner_url:
+    name: "Διεύθυνση miner"
+    description: >-
+      Η διεύθυνση στην οποία ανοίγετε τον πίνακα του Twitch Miner από αυτό το
+      δίκτυο, όπως http://192.168.1.10:8080 ή https://miner.example.com.
+      Ένα υποδιάδρομος διατηρείται (https://example.com/miner/).
+  verify_tls:
+    name: "Έλεγχος πιστοποιητικού HTTPS"
+    description: >-
+      Ενεργό από προεπιλογή. Απενεργοποιήστε το μόνο για μια διεύθυνση
+      https:// της οποίας το πιστοποιητικό είναι αυτο-υπογεγραμμένο.
+  forward_ha_user:
+    name: "Παράλειψη κωδικού miner μέσω Home Assistant"
+    description: >-
+      Ανενεργό από προεπιλογή. Ενεργό: ο miner σας συνδέει ως τον χρήστη
+      σας στο Home Assistant, χωρίς δικό του κωδικό. Χρειάζεται τα
+      MINER_AUTH_HEADER, MINER_PROXY_NETWORKS και MINER_AUTH_USERS του
+      miner να έχουν οριστεί όπως δείχνει η τεκμηρίωση.

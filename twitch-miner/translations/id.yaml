@@ -1,0 +1,34 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Kata sandi dasbor"
+    description: >-
+      Wajib, 12 karakter atau lebih. Masuk langsung ke dasbor (lewat port
+      antarmuka web opsional, atau skrip apa pun yang memanggil API
+      dengannya). Dengan "Lewati kata sandi untuk ingress" aktif, ingress
+      Home Assistant tidak pernah memintanya.
+  MINER_INGRESS_TRUST:
+    name: "Lewati kata sandi untuk ingress"
+    description: >-
+      Aktif: permintaan yang mencapai dasbor lewat ingress Home Assistant
+      (entri di bilah sisi, atau "Buka Web UI") masuk sebagai siapa pun
+      yang sudah masuk ke Home Assistant, tanpa kata sandi terpisah. Nonaktif
+      secara bawaan. Tidak pernah berlaku untuk port antarmuka web opsional
+      di atas, atau cara lain mencapai aplikasi: itu tetap memerlukan kata
+      sandi dasbor.
+  MINER_ALLOWED_HOSTS:
+    name: "Nama host tambahan"
+    description: >-
+      Nama host dipisahkan koma yang juga boleh dijangkau peramban di port
+      antarmuka web, selain alamat IP dan nama yang berakhiran .local,
+      .home.arpa atau .internal (selalu diizinkan). Hanya diperlukan saat
+      port itu diaktifkan, untuk nama seperti homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Tawarkan integrasi ke Home Assistant"
+    description: >-
+      Aktif secara bawaan: setiap kali dimulai, aplikasi menawarkan
+      integrasi Twitch Miner ke Home Assistant, dengan token hanya-baca
+      yang dibuatnya untuk integrasi itu di Pengaturan aplikasi › Keamanan
+      & proxy › API lokal. Matikan jika token tersebut sengaja dicabut;
+      jika tidak, aplikasi membuat token baru saat dimulai berikutnya.
+network:
+  8080/tcp: "Antarmuka web (tidak diperlukan dengan ingress)"

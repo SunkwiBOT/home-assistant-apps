@@ -1,0 +1,35 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Passord for oversikten"
+    description: >-
+      Påkrevd, 12 tegn eller flere. Logger deg direkte inn på oversikten
+      (via den valgfrie webgrensesnitt-porten, eller et skript som kaller
+      API-et med det). Med "Hopp over passord for ingress" på spør Home
+      Assistants ingress aldri om det.
+  MINER_INGRESS_TRUST:
+    name: "Hopp over passord for ingress"
+    description: >-
+      På: en forespørsel som når oversikten via Home Assistants ingress
+      (oppføringen i sidepanelet, eller "Åpne nettgrensesnitt"), logger inn
+      som den som allerede er logget inn i Home Assistant, uten eget
+      passord. Av som standard. Gjelder aldri den valgfrie
+      webgrensesnitt-porten ovenfor, eller noen annen måte å nå tillegget
+      på: de krever fortsatt passordet for oversikten.
+  MINER_ALLOWED_HOSTS:
+    name: "Ekstra vertsnavn"
+    description: >-
+      Kommaseparerte vertsnavn som en nettleser også kan nå
+      webgrensesnitt-porten på, i tillegg til IP-adresser og navn som
+      slutter på .local, .home.arpa eller .internal (alltid tillatt). Bare
+      nødvendig med den porten slått på, for et navn som
+      homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Tilby integrasjonen til Home Assistant"
+    description: >-
+      På som standard: ved hver oppstart tilbyr appen Home Assistant Kick
+      Miner-integrasjonen, med et skrivebeskyttet token den oppretter for
+      den i Appinnstillinger › Sikkerhet & proxy › Lokalt API. Slå det av
+      når dette tokenet er trukket tilbake med vilje, ellers oppretter
+      appen et nytt ved neste oppstart.
+network:
+  8080/tcp: "Webgrensesnitt (ikke nødvendig med ingress)"

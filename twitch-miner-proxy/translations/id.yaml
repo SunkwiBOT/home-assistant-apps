@@ -1,0 +1,19 @@
+configuration:
+  miner_url:
+    name: "Alamat miner"
+    description: >-
+      Alamat tempat Anda membuka dasbor Twitch Miner dari jaringan ini, seperti
+      http://192.168.1.10:8080 atau https://miner.example.com. Subjalur
+      tetap dipertahankan (https://example.com/miner/).
+  verify_tls:
+    name: "Periksa sertifikat HTTPS"
+    description: >-
+      Aktif secara bawaan. Nonaktifkan hanya untuk alamat https:// yang
+      sertifikatnya ditandatangani sendiri.
+  forward_ha_user:
+    name: "Lewati kata sandi miner lewat Home Assistant"
+    description: >-
+      Nonaktif secara bawaan. Aktif: miner masuk sebagai pengguna Home
+      Assistant Anda, tanpa kata sandinya sendiri. Memerlukan
+      MINER_AUTH_HEADER, MINER_PROXY_NETWORKS, dan MINER_AUTH_USERS milik
+      miner diatur seperti yang ditunjukkan dokumentasi.

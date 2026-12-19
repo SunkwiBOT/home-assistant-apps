@@ -1,0 +1,36 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Parola panoului"
+    description: >-
+      Obligatorie, 12 caractere sau mai mult. Te autentifică direct în
+      panou (prin portul opțional al interfeței web, sau orice script care
+      apelează API-ul cu ea). Cu „Omite parola pentru ingress” activat,
+      ingress-ul Home Assistant nu o cere niciodată.
+  MINER_INGRESS_TRUST:
+    name: "Omite parola pentru ingress"
+    description: >-
+      Activat: o cerere care ajunge la panou prin ingress-ul Home Assistant
+      (intrarea din bara laterală, sau „Deschide interfața web”), se
+      autentifică drept cine este deja autentificat în Home Assistant, fără
+      o parolă separată. Dezactivat implicit. Nu se aplică niciodată
+      portului opțional al interfeței web de mai sus, nici oricărui alt mod
+      de a accesa suplimentul: acelea cer în continuare parola panoului.
+  MINER_ALLOWED_HOSTS:
+    name: "Nume de gazdă suplimentare"
+    description: >-
+      Nume de gazdă separate prin virgulă, pe care un browser le poate
+      folosi și el pentru a ajunge la portul interfeței web, pe lângă
+      adrese IP și nume terminate în .local, .home.arpa sau .internal
+      (mereu permise). Necesar doar cu acel port activat, pentru un nume ca
+      homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Propune integrarea în Home Assistant"
+    description: >-
+      Activat implicit: la fiecare pornire, aplicația propune integrarea
+      Kick Miner în Home Assistant, cu un token doar pentru citire pe care
+      îl creează pentru ea în Setările aplicației › Securitate & proxy ›
+      API local. Dezactivați-l dacă acest token a fost revocat
+      intenționat; altfel aplicația creează unul nou la următoarea
+      pornire.
+network:
+  8080/tcp: "Interfață web (nu e necesară cu ingress)"

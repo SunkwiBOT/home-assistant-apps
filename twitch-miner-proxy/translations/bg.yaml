@@ -1,0 +1,19 @@
+configuration:
+  miner_url:
+    name: "Адрес на миньора"
+    description: >-
+      Адресът, на който отваряте таблото на Twitch Miner от тази мрежа, напр.
+      http://192.168.1.10:8080 или https://miner.example.com. Подпътят се
+      запазва (https://example.com/miner/).
+  verify_tls:
+    name: "Проверка на HTTPS сертификата"
+    description: >-
+      Включено по подразбиране. Изключете го само за https:// адрес, чийто
+      сертификат е самоподписан.
+  forward_ha_user:
+    name: "Прескачане на паролата на миньора през Home Assistant"
+    description: >-
+      Изключено по подразбиране. Включено: миньорът ви вписва като вашия
+      потребител в Home Assistant, без собствена парола. Изисква
+      MINER_AUTH_HEADER, MINER_PROXY_NETWORKS и MINER_AUTH_USERS на
+      миньора, зададени както показва документацията.

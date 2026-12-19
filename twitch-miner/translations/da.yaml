@@ -1,0 +1,34 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Adgangskode til oversigten"
+    description: >-
+      Påkrævet, 12 tegn eller flere. Logger direkte ind på oversigten (via
+      den valgfrie webinterface-port eller et script, der kalder API'et med
+      den). Med "Spring adgangskode over for ingress" slået til beder Home
+      Assistants ingress aldrig om den.
+  MINER_INGRESS_TRUST:
+    name: "Spring adgangskode over for ingress"
+    description: >-
+      Til: en forespørgsel, der når oversigten via Home Assistants ingress
+      (punktet i sidepanelet eller "Åbn webinterface"), logger ind som den,
+      der allerede er logget ind på Home Assistant, uden separat
+      adgangskode. Slået fra som standard. Gælder aldrig den valgfrie
+      webinterface-port ovenfor eller nogen anden måde at nå appen på:
+      de kræver stadig adgangskoden til oversigten.
+  MINER_ALLOWED_HOSTS:
+    name: "Ekstra værtsnavne"
+    description: >-
+      Værtsnavne adskilt med kommaer, som en browser også må nå
+      webinterface-porten på, ud over IP-adresser og navne, der ender på
+      .local, .home.arpa eller .internal (altid tilladt). Kun nødvendigt,
+      når den port er slået til, til et navn som homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Tilbyd integrationen til Home Assistant"
+    description: >-
+      Slået til som standard: ved hver start tilbyder appen Home Assistant
+      Twitch Miner-integrationen med et skrivebeskyttet token, som den
+      opretter til den i Appindstillinger › Sikkerhed & proxy › Lokal API.
+      Slå det fra, når det token er tilbagekaldt med vilje, ellers
+      opretter appen et nyt ved næste start.
+network:
+  8080/tcp: "Webinterface (ikke nødvendigt med ingress)"

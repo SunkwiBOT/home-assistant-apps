@@ -1,0 +1,56 @@
+name: "Twitch Miner"
+version: "2.0.0"
+slug: "twitch_miner"
+description: "Farm Twitch Drops, badges and channel points on as many accounts as you want, shown inside Home Assistant"
+url: "https://github.com/SunkwiBOT/twitch-miner"
+# ! amd64 and aarch64 only: the published image has no armv7/armhf/i386 build
+# (Dockerfile cross-compiles for exactly these two targets).
+arch:
+  - amd64
+  - aarch64
+# ! The image has no shell (`FROM scratch`, a single static Rust binary): there is
+# no bashio to read /data/options.json, so options are passed as environment
+# variables instead, the same MINER_* names the Docker Compose docs already use.
+legacy: true
+# ! No `image:`: Home Assistant builds the Dockerfile on top of the release image
+# it names directly, so the app can write the root-owned /data.
+ingress: true
+ingress_port: 8080
+# ! Pure rotated technical logs (one file a day, the last 14 kept): they
+# regenerate within minutes, no state a restore needs.
+backup_exclude:
+  - "logs/*"
+# ! Cold: the Supervisor stops the app for the few seconds its own backup
+# takes, so the WAL database it copies is never mid-checkpoint.
+backup: cold
+# ! Lets the miner announce itself to the Supervisor once started
+# (`POST /discovery`), so Home Assistant offers the `twitch_miner` integration
+# as "discovered" instead of the user typing the app's hostname by hand.
+discovery:
+  - "twitch_miner"
+# ! The miner reaches the Supervisor over the app's own socket (SUPERVISOR_SOCKET),
+# so it needs no SUPERVISOR_TOKEN on the TCP API, which the Supervisor deprecates.
+# A Supervisor older than 2026.11.1 ignores this key, sets no socket and keeps
+# the token, which the miner then uses.
+supervisor_api_tcp: false
+panel_icon: "mdi:twitch"
+panel_title: "Twitch Miner"
+# ! Off by default: Home Assistant's own ingress already shows the dashboard,
+# authenticated by a Home Assistant session. Turn this on only to also reach
+# it directly, e.g. from a device that is not signed in to Home Assistant;
+# MINER_PASSWORD (or Home Assistant's own login, when MINER_INGRESS_TRUST is
+# on and the request came through ingress) is still required either way.
+ports:
+  8080/tcp: null
+ports_description:
+  8080/tcp: "Web interface (not needed with ingress)"
+options:
+  MINER_PASSWORD: ""
+  MINER_INGRESS_TRUST: false
+  MINER_ALLOWED_HOSTS: ""
+  MINER_SUPERVISOR_DISCOVERY: true
+schema:
+  MINER_PASSWORD: "password(12,)"
+  MINER_INGRESS_TRUST: "bool"
+  MINER_ALLOWED_HOSTS: "str?"
+  MINER_SUPERVISOR_DISCOVERY: "bool"

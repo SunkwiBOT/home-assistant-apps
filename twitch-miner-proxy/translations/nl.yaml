@@ -1,0 +1,19 @@
+configuration:
+  miner_url:
+    name: "Adres van de miner"
+    description: >-
+      Het adres waarop je het dashboard van Twitch Miner vanuit dit netwerk
+      opent, zoals http://192.168.1.10:8080 of https://miner.example.com.
+      Een subpad blijft behouden (https://example.com/miner/).
+  verify_tls:
+    name: "HTTPS-certificaat controleren"
+    description: >-
+      Standaard aan. Zet dit alleen uit voor een https://-adres waarvan het
+      certificaat zelfondertekend is.
+  forward_ha_user:
+    name: "Wachtwoord van de miner overslaan via Home Assistant"
+    description: >-
+      Standaard uit. Aan: de miner meldt je aan als je Home
+      Assistant-gebruiker, zonder eigen wachtwoord. Vereist dat
+      MINER_AUTH_HEADER, MINER_PROXY_NETWORKS en MINER_AUTH_USERS van de
+      miner zijn ingesteld zoals de documentatie laat zien.

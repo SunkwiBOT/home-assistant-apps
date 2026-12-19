@@ -1,0 +1,36 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Hasło pulpitu"
+    description: >-
+      Wymagane, 12 znaków lub więcej. Loguje bezpośrednio do pulpitu (przez
+      opcjonalny port interfejsu internetowego lub dowolny skrypt, który
+      wywołuje nim API). Przy włączonym „Pomiń hasło dla ingress”, ingress
+      Home Assistant nigdy o nie nie pyta.
+  MINER_INGRESS_TRUST:
+    name: "Pomiń hasło dla ingress"
+    description: >-
+      Włączone: żądanie, które dociera do pulpitu przez ingress Home
+      Assistant (wpis na pasku bocznym lub „Otwórz interfejs WWW”), loguje
+      się jako osoba już zalogowana do Home Assistant, bez osobnego hasła.
+      Domyślnie wyłączone. Nigdy nie dotyczy powyższego opcjonalnego portu
+      interfejsu internetowego ani żadnego innego sposobu dostępu do
+      dodatku: te nadal wymagają hasła pulpitu.
+  MINER_ALLOWED_HOSTS:
+    name: "Dodatkowe nazwy hostów"
+    description: >-
+      Nazwy hostów oddzielone przecinkami, pod którymi przeglądarka może
+      również uzyskać dostęp do portu interfejsu internetowego, oprócz
+      adresów IP i nazw kończących się na .local, .home.arpa lub .internal
+      (zawsze dozwolone). Potrzebne tylko przy włączonym tym porcie, dla
+      nazwy takiej jak homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Proponuj integrację w Home Assistant"
+    description: >-
+      Domyślnie włączone: przy każdym uruchomieniu aplikacja proponuje
+      Home Assistant integrację Twitch Miner z tokenem tylko do odczytu,
+      który tworzy dla niej w Ustawienia aplikacji › Bezpieczeństwo &
+      proxy › Lokalne API. Należy wyłączyć, jeśli ten token celowo
+      unieważniono, w przeciwnym razie aplikacja utworzy nowy przy
+      następnym uruchomieniu.
+network:
+  8080/tcp: "Interfejs WWW (niepotrzebny przy ingress)"

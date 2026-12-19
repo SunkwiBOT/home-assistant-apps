@@ -1,0 +1,27 @@
+name: "Kick Miner Proxy"
+version: "1.0.0"
+slug: "kick_miner_proxy"
+description: "Show a Kick Miner that runs on another machine (NAS, PC, server) inside Home Assistant"
+url: "https://github.com/SunkwiBOT/home-assistant-apps/tree/main/kick-miner-proxy"
+# ! armhf, armv7 and i386 are left out: Home Assistant no longer supports them.
+arch:
+  - amd64
+  - aarch64
+# ! No `image:`: Home Assistant builds the small nginx image next to this file.
+# Options reach the entrypoint script as environment variables.
+legacy: true
+# ! No `homeassistant:` minimum: that key pins Home Assistant Core, while
+# `forward_ha_user` needs Supervisor 2026.10.3 or later
+# (home-assistant/supervisor#7377). The Supervisor updates itself
+# and refuses app installs while outdated; DOCS.md states the requirement.
+ingress: true
+panel_icon: "mdi:alpha-k-box-outline"
+panel_title: "Kick Miner"
+options:
+  miner_url: ""
+  verify_tls: true
+  forward_ha_user: false
+schema:
+  miner_url: "url"
+  verify_tls: "bool"
+  forward_ha_user: "bool"

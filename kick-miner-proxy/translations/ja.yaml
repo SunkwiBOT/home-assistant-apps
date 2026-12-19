@@ -1,0 +1,19 @@
+configuration:
+  miner_url:
+    name: "マイナーのアドレス"
+    description: >-
+      このネットワークから Kick Miner のダッシュボードを開くアドレス、例えば
+      http://192.168.1.10:8080 や https://miner.example.com。サブパスは
+      保持されます（https://example.com/miner/）。
+  verify_tls:
+    name: "HTTPS 証明書を確認する"
+    description: >-
+      既定ではオン。証明書が自己署名の https:// アドレスのときのみ
+      オフにしてください。
+  forward_ha_user:
+    name: "Home Assistant 経由でマイナーのパスワードを省略"
+    description: >-
+      既定ではオフ。オン：マイナーはあなたを Home Assistant のユーザーと
+      してサインインさせ、独自のパスワードは不要になります。ドキュメントの
+      通りにマイナーの MINER_AUTH_HEADER、MINER_PROXY_NETWORKS、
+      MINER_AUTH_USERS を設定する必要があります。

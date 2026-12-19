@@ -1,0 +1,19 @@
+configuration:
+  miner_url:
+    name: "마이너 주소"
+    description: >-
+      이 네트워크에서 Twitch Miner의 대시보드를 여는 주소예요. 예:
+      http://192.168.1.10:8080 또는 https://miner.example.com. 하위 경로는
+      유지돼요(https://example.com/miner/).
+  verify_tls:
+    name: "HTTPS 인증서 확인"
+    description: >-
+      기본값은 켬이에요. 인증서가 자체 서명된 https:// 주소에만 꺼
+      주세요.
+  forward_ha_user:
+    name: "Home Assistant를 통해 마이너 비밀번호 건너뛰기"
+    description: >-
+      기본값은 꺼짐이에요. 켬: 마이너가 자체 비밀번호 없이 당신을 Home
+      Assistant 사용자로 로그인시켜요. 문서에 나온 대로 마이너의
+      MINER_AUTH_HEADER, MINER_PROXY_NETWORKS, MINER_AUTH_USERS를 설정해야
+      해요.

@@ -1,0 +1,35 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Senha do painel"
+    description: >-
+      Obrigatória, 12 caracteres ou mais. Faz login diretamente no painel
+      (pela porta opcional da interface web, ou qualquer script que chame a
+      API com ela). Com "Pular senha para o ingress" ativado, o ingress do
+      Home Assistant nunca a pede.
+  MINER_INGRESS_TRUST:
+    name: "Pular senha para o ingress"
+    description: >-
+      Ativado: uma requisição que chega ao painel pelo ingress do Home
+      Assistant (o item na barra lateral, ou "Abrir interface web"), faz
+      login como quem já está conectado ao Home Assistant, sem senha
+      separada. Desativado por padrão. Nunca se aplica à porta opcional da
+      interface web acima, nem a qualquer outra forma de acessar o aplicativo:
+      elas continuam exigindo a senha do painel.
+  MINER_ALLOWED_HOSTS:
+    name: "Nomes de host extras"
+    description: >-
+      Nomes de host separados por vírgula pelos quais um navegador também
+      pode acessar a porta da interface web, além de endereços IP e nomes
+      terminados em .local, .home.arpa ou .internal (sempre permitidos).
+      Necessário apenas com essa porta ativada, para um nome como
+      homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Oferecer a integração ao Home Assistant"
+    description: >-
+      Ativado por padrão: a cada início, o app oferece a integração Twitch
+      Miner ao Home Assistant, com um token somente leitura que cria para
+      ela em Configurações do app › Segurança & proxy › API local.
+      Desative se esse token foi revogado de propósito; caso contrário, o
+      app cria um novo no próximo início.
+network:
+  8080/tcp: "Interface web (desnecessária com ingress)"

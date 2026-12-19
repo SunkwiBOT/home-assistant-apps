@@ -1,0 +1,34 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Dashboardwachtwoord"
+    description: >-
+      Verplicht, 12 tekens of meer. Meldt je direct aan bij het dashboard
+      (via de optionele webinterfacepoort, of elk script dat de API
+      ermee aanroept). Met "Wachtwoord overslaan voor ingress" aan vraagt
+      de ingress van Home Assistant er nooit om.
+  MINER_INGRESS_TRUST:
+    name: "Wachtwoord overslaan voor ingress"
+    description: >-
+      Aan: een verzoek dat het dashboard bereikt via de ingress van Home
+      Assistant (het item in de zijbalk, of "Web-UI openen"), meldt zich aan
+      als wie al is aangemeld bij Home Assistant, zonder apart wachtwoord.
+      Standaard uit. Geldt nooit voor de optionele webinterfacepoort
+      hierboven, of voor enige andere manier om de app te bereiken: die
+      vereisen nog steeds het dashboardwachtwoord.
+  MINER_ALLOWED_HOSTS:
+    name: "Extra hostnamen"
+    description: >-
+      Door komma's gescheiden hostnamen waarop een browser ook de
+      webinterfacepoort mag bereiken, naast IP-adressen en namen die eindigen
+      op .local, .home.arpa of .internal (altijd toegestaan). Alleen nodig
+      met die poort aan, voor een naam zoals homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Integratie aanbieden aan Home Assistant"
+    description: >-
+      Standaard aan: bij elke start biedt de app Home Assistant de Kick
+      Miner-integratie aan, met een alleen-lezentoken dat ze daarvoor
+      aanmaakt in App-instellingen › Beveiliging & proxy › Lokale API. Zet
+      dit uit als dat token bewust is ingetrokken, anders maakt de app bij
+      de volgende start een nieuw aan.
+network:
+  8080/tcp: "Webinterface (niet nodig met ingress)"

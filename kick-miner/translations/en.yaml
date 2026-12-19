@@ -1,0 +1,34 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Dashboard password"
+    description: >-
+      Required, 12 characters or more. Signs in to the dashboard directly
+      (over the optional web interface port, or any script that calls the
+      API with it). With "Skip password for ingress" on, Home Assistant's
+      ingress never asks for it.
+  MINER_INGRESS_TRUST:
+    name: "Skip password for ingress"
+    description: >-
+      On: a request that reaches the dashboard through Home Assistant's
+      ingress (the sidebar entry, or "Open Web UI") signs in as whoever is
+      already signed in to Home Assistant, with no separate password. Off by
+      default. This never applies to the optional web interface port above,
+      or to any other way of reaching the app: those still need the
+      dashboard password.
+  MINER_ALLOWED_HOSTS:
+    name: "Extra host names"
+    description: >-
+      Comma-separated host names a browser may also reach the web interface
+      port at, on top of IP addresses and names ending in .local,
+      .home.arpa or .internal (always allowed). Needed only with that port
+      turned on, for a name such as homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Offer the integration to Home Assistant"
+    description: >-
+      On by default: at each start, the app offers the Kick Miner
+      integration to Home Assistant, with a read-only token it creates for
+      it in App settings › Security & proxy › Local API. Turn it off once
+      that token was revoked on purpose, or the app creates a new one at
+      its next start.
+network:
+  8080/tcp: "Web interface (not needed with ingress)"

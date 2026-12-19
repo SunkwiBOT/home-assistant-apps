@@ -1,0 +1,20 @@
+configuration:
+  miner_url:
+    name: "Miner-Adresse"
+    description: >-
+      Die Adresse, unter der Sie das Dashboard von Twitch Miner aus diesem
+      Netzwerk öffnen, z. B. http://192.168.1.10:8080 oder
+      https://miner.example.com. Ein Unterpfad bleibt erhalten
+      (https://example.com/miner/).
+  verify_tls:
+    name: "HTTPS-Zertifikat prüfen"
+    description: >-
+      Standardmäßig aktiviert. Nur für eine https://-Adresse deaktivieren,
+      deren Zertifikat selbstsigniert ist.
+  forward_ha_user:
+    name: "Miner-Passwort über Home Assistant überspringen"
+    description: >-
+      Standardmäßig deaktiviert. Aktiviert: Der Miner meldet Sie als Ihren
+      Home-Assistant-Benutzer an, ohne eigenes Passwort. Erfordert, dass
+      MINER_AUTH_HEADER, MINER_PROXY_NETWORKS und MINER_AUTH_USERS des
+      Miners wie in der Dokumentation gezeigt gesetzt sind.

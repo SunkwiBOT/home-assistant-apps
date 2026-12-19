@@ -1,0 +1,19 @@
+configuration:
+  miner_url:
+    name: "ที่อยู่ของ miner"
+    description: >-
+      ที่อยู่ที่คุณใช้เปิดแดชบอร์ดของ Kick Miner จากเครือข่ายนี้ เช่น
+      http://192.168.1.10:8080 หรือ https://miner.example.com จะยังคงเก็บ
+      ซับพาธไว้ (https://example.com/miner/)
+  verify_tls:
+    name: "ตรวจสอบใบรับรอง HTTPS"
+    description: >-
+      เปิดโดยค่าเริ่มต้น ปิดเฉพาะสำหรับที่อยู่ https:// ที่ใบรับรองเป็นแบบ
+      เซ็นชื่อด้วยตนเอง
+  forward_ha_user:
+    name: "ข้ามรหัสผ่านของ miner ผ่าน Home Assistant"
+    description: >-
+      ปิดโดยค่าเริ่มต้น เปิด: miner จะลงชื่อเข้าใช้ให้คุณในฐานะผู้ใช้ Home
+      Assistant ของคุณ โดยไม่ต้องมีรหัสผ่านของตัวเอง ต้องตั้งค่า
+      MINER_AUTH_HEADER, MINER_PROXY_NETWORKS และ MINER_AUTH_USERS ของ
+      miner ตามที่เอกสารแสดงไว้

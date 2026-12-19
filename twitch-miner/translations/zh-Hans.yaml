@@ -1,0 +1,27 @@
+configuration:
+  MINER_PASSWORD:
+    name: "仪表盘密码"
+    description: >-
+      必填，至少 12 个字符。直接登录仪表盘（通过可选的网页界面端口，或
+      任何用它调用 API 的脚本）。开启“ingress 跳过密码”后，Home Assistant
+      的 ingress 永远不会再询问它。
+  MINER_INGRESS_TRUST:
+    name: "ingress 跳过密码"
+    description: >-
+      开启：通过 Home Assistant 的 ingress（侧边栏条目，或“打开网页
+      界面”）到达仪表盘的请求，会以已登录 Home Assistant 的用户身份登录，
+      无需单独的密码。默认关闭。此选项对上方可选的网页界面端口，或访问
+      此附加组件的任何其他方式都不生效：那些方式仍需要仪表盘密码。
+  MINER_ALLOWED_HOSTS:
+    name: "额外的主机名"
+    description: >-
+      以逗号分隔的主机名，浏览器也可以通过它们访问网页界面端口，这是在
+      IP 地址和以 .local、.home.arpa 或 .internal 结尾的名称（始终允许）
+      之外的补充。仅在该端口开启时才需要，用于类似
+      homeassistant.fritz.box 的名称。
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "向 Home Assistant 提供集成"
+    description: >-
+      默认开启：每次启动时，应用都会向 Home Assistant 提供 Twitch Miner 集成，并在 应用设置 › 安全和代理 › 本地 API 中为其创建一个只读令牌。如果该令牌是有意撤销的，请关闭此项，否则应用会在下次启动时创建新令牌。
+network:
+  8080/tcp: "网页界面（使用 ingress 时不需要）"

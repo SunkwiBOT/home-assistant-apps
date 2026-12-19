@@ -1,0 +1,38 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Áttekintés jelszava"
+    description: >-
+      Kötelező, legalább 12 karakter. Közvetlenül bejelentkeztet az
+      áttekintésbe (az opcionális webes felület portján keresztül, vagy
+      bármely szkripten, amely ezzel hívja meg az API-t). Ha a „Jelszó
+      kihagyása ingresshez” be van kapcsolva, a Home Assistant ingressze
+      sohasem kéri.
+  MINER_INGRESS_TRUST:
+    name: "Jelszó kihagyása ingresshez"
+    description: >-
+      Bekapcsolva: egy kérés, amely a Home Assistant ingresszén keresztül
+      éri el az áttekintést (az oldalsávon lévő bejegyzés, vagy a „Webes
+      felület megnyitása”), annak a felhasználónak jelentkezik be, aki már
+      be van jelentkezve a Home Assistantba, külön jelszó nélkül.
+      Alapértelmezés szerint kikapcsolva. Soha nem vonatkozik a fenti
+      opcionális webes felület portjára, sem a kiegészítő elérésének bármely
+      más módjára: azok továbbra is az áttekintés jelszavát igénylik.
+  MINER_ALLOWED_HOSTS:
+    name: "További gépnevek"
+    description: >-
+      Vesszővel elválasztott gépnevek, amelyeken a böngésző is elérheti a
+      webes felület portját, az IP-címeken és a .local, .home.arpa vagy
+      .internal végű neveken felül (mindig engedélyezett). Csak akkor
+      szükséges, ha ez a port be van kapcsolva, olyan névhez, mint a
+      homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Az integráció felajánlása a Home Assistantnak"
+    description: >-
+      Alapértelmezetten be van kapcsolva: az alkalmazás minden indításkor
+      felajánlja a Home Assistantnak a(z) Twitch Miner integrációt egy
+      csak olvasható tokennel, amelyet ehhez hoz létre az
+      Alkalmazásbeállítások › Biztonság & proxy › Helyi API helyen.
+      Kapcsolja ki, ha ezt a tokent szándékosan visszavonták, különben az
+      alkalmazás a következő indításkor újat hoz létre.
+network:
+  8080/tcp: "Webes felület (ingresszel nem szükséges)"

@@ -1,0 +1,35 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Hallintapaneelin salasana"
+    description: >-
+      Pakollinen, vähintään 12 merkkiä. Kirjautuu suoraan hallintapaneeliin
+      (valinnaisen hallintapaneelin portin kautta, tai minkä tahansa
+      skriptin kautta, joka kutsuu API:a sillä). Kun "Ohita salasana
+      ingressille" on päällä, Home Assistantin ingress ei koskaan kysy sitä.
+  MINER_INGRESS_TRUST:
+    name: "Ohita salasana ingressille"
+    description: >-
+      Päällä: pyyntö, joka saapuu hallintapaneeliin Home Assistantin
+      ingressin kautta (sivupalkin kohta tai "Avaa Web-käyttöliittymä"),
+      kirjautuu sisään jo Home Assistantiin kirjautuneena käyttäjänä, ilman
+      erillistä salasanaa. Pois päältä oletuksena. Ei koskaan koske yllä
+      olevaa valinnaista hallintapaneelin porttia eikä mitään muuta tapaa
+      tavoittaa lisäosa: ne vaativat edelleen hallintapaneelin salasanan.
+  MINER_ALLOWED_HOSTS:
+    name: "Lisähostnimet"
+    description: >-
+      Pilkuilla erotetut hostnimet, joiden kautta selain voi myös tavoittaa
+      hallintapaneelin portin, IP-osoitteiden sekä .local-, .home.arpa- tai
+      .internal-päätteisten nimien lisäksi (aina sallittu). Tarvitaan vain,
+      kun kyseinen portti on päällä, nimelle kuten homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Tarjoa integraatio Home Assistantille"
+    description: >-
+      Oletuksena päällä: sovellus tarjoaa jokaisella käynnistyksellä Kick
+      Miner-integraation Home Assistantille ja luo sille vain luku
+      -tunnuksen kohtaan Sovelluksen asetukset › Tietoturva &
+      välityspalvelin › Paikallinen API. Poista tämä käytöstä, jos tunnus
+      peruttiin tarkoituksella, muuten sovellus luo uuden seuraavalla
+      käynnistyksellä.
+network:
+  8080/tcp: "Hallintapaneeli (ei tarvita ingressin kanssa)"

@@ -1,0 +1,19 @@
+configuration:
+  miner_url:
+    name: "Адрес майнера"
+    description: >-
+      Адрес, по которому вы открываете панель Kick Miner из этой сети,
+      например http://192.168.1.10:8080 или https://miner.example.com.
+      Подпуть сохраняется (https://example.com/miner/).
+  verify_tls:
+    name: "Проверять HTTPS-сертификат"
+    description: >-
+      Включено по умолчанию. Отключайте только для адреса https://, чей
+      сертификат самоподписанный.
+  forward_ha_user:
+    name: "Пропускать пароль майнера через Home Assistant"
+    description: >-
+      Выключено по умолчанию. Включено: майнер входит под вашим
+      пользователем Home Assistant, без собственного пароля. Требует, чтобы
+      MINER_AUTH_HEADER, MINER_PROXY_NETWORKS и MINER_AUTH_USERS майнера
+      были заданы, как показано в документации.

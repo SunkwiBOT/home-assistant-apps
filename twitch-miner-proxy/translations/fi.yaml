@@ -1,0 +1,20 @@
+configuration:
+  miner_url:
+    name: "Minerin osoite"
+    description: >-
+      Osoite, josta avaat Twitch Miner-sovelluksen hallintapaneelin tästä
+      verkosta, esim. http://192.168.1.10:8080 tai
+      https://miner.example.com. Aliosoite säilyy
+      (https://example.com/miner/).
+  verify_tls:
+    name: "Tarkista HTTPS-varmenne"
+    description: >-
+      Päällä oletuksena. Poista käytöstä vain https://-osoitteelle, jonka
+      varmenne on itse allekirjoitettu.
+  forward_ha_user:
+    name: "Ohita minerin salasana Home Assistantin kautta"
+    description: >-
+      Pois päältä oletuksena. Päällä: miner kirjaa sinut sisään Home
+      Assistant -käyttäjänäsi, ilman omaa salasanaa. Vaatii, että minerin
+      MINER_AUTH_HEADER, MINER_PROXY_NETWORKS ja MINER_AUTH_USERS on
+      asetettu dokumentaation mukaisesti.

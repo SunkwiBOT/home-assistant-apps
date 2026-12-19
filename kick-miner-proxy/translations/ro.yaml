@@ -1,0 +1,19 @@
+configuration:
+  miner_url:
+    name: "Adresa minerului"
+    description: >-
+      Adresa la care deschizi panoul Kick Miner din această rețea, precum
+      http://192.168.1.10:8080 sau https://miner.example.com. O subcale
+      este păstrată (https://example.com/miner/).
+  verify_tls:
+    name: "Verifică certificatul HTTPS"
+    description: >-
+      Activat implicit. Dezactivează-l doar pentru o adresă https:// al
+      cărei certificat este autosemnat.
+  forward_ha_user:
+    name: "Omite parola minerului prin Home Assistant"
+    description: >-
+      Dezactivat implicit. Activat: minerul te autentifică drept
+      utilizatorul tău Home Assistant, fără propria parolă. Necesită ca
+      MINER_AUTH_HEADER, MINER_PROXY_NETWORKS și MINER_AUTH_USERS ale
+      minerului să fie setate așa cum arată documentația.

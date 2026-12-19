@@ -1,0 +1,19 @@
+configuration:
+  miner_url:
+    name: "Adres minera"
+    description: >-
+      Adres, pod którym otwierasz pulpit Twitch Miner z tej sieci, np.
+      http://192.168.1.10:8080 lub https://miner.example.com. Podścieżka
+      jest zachowana (https://example.com/miner/).
+  verify_tls:
+    name: "Sprawdzaj certyfikat HTTPS"
+    description: >-
+      Domyślnie włączone. Wyłącz tylko dla adresu https://, którego
+      certyfikat jest samopodpisany.
+  forward_ha_user:
+    name: "Pomiń hasło minera przez Home Assistant"
+    description: >-
+      Domyślnie wyłączone. Włączone: miner loguje cię jako twojego
+      użytkownika Home Assistant, bez własnego hasła. Wymaga ustawienia
+      MINER_AUTH_HEADER, MINER_PROXY_NETWORKS i MINER_AUTH_USERS minera, jak
+      pokazuje dokumentacja.

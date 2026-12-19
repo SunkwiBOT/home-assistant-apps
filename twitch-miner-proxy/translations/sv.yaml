@@ -1,0 +1,19 @@
+configuration:
+  miner_url:
+    name: "Minerns adress"
+    description: >-
+      Adressen du öppnar Twitch Miners översikt på från det här nätverket, t.ex.
+      http://192.168.1.10:8080 eller https://miner.example.com. En
+      underökväg behålls (https://example.com/miner/).
+  verify_tls:
+    name: "Kontrollera HTTPS-certifikatet"
+    description: >-
+      På som standard. Stäng av det bara för en https://-adress vars
+      certifikat är självsignerat.
+  forward_ha_user:
+    name: "Hoppa över minerns lösenord via Home Assistant"
+    description: >-
+      Av som standard. På: minern loggar in dig som din Home
+      Assistant-användare, utan eget lösenord. Kräver att minerns
+      MINER_AUTH_HEADER, MINER_PROXY_NETWORKS och MINER_AUTH_USERS är satta
+      enligt dokumentationen.

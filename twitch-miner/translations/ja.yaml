@@ -1,0 +1,31 @@
+configuration:
+  MINER_PASSWORD:
+    name: "ダッシュボードのパスワード"
+    description: >-
+      必須、12 文字以上。ダッシュボードに直接サインインします（任意の
+      Web インターフェースのポート経由、またはこれを使って API を呼ぶ
+      スクリプトから）。「ingress ではパスワードを省略」をオンにすると、
+      Home Assistant の ingress は二度と尋ねません。
+  MINER_INGRESS_TRUST:
+    name: "ingress ではパスワードを省略"
+    description: >-
+      オン：Home Assistant の ingress（サイドバーの項目、または「Web UI
+      を開く」）経由でダッシュボードに届いたリクエストは、すでに Home
+      Assistant にサインインしているユーザーとして、別のパスワードなしで
+      サインインします。既定ではオフです。上の任意の Web インターフェース
+      のポートや、アドオンへのほかの到達方法には決して適用されません：
+      それらには引き続きダッシュボードのパスワードが必要です。
+  MINER_ALLOWED_HOSTS:
+    name: "追加のホスト名"
+    description: >-
+      カンマ区切りのホスト名で、ブラウザが Web インターフェースのポートに
+      もアクセスできるようになります。IP アドレスや .local、.home.arpa、
+      .internal で終わる名前（常に許可）に加えて使えます。このポートを
+      オンにした場合のみ必要で、homeassistant.fritz.box のような名前に
+      使います。
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Home Assistant に統合を提案"
+    description: >-
+      既定でオン：起動するたびに、アプリは Home Assistant に Twitch Miner 統合を提案し、そのための読み取り専用トークンを アプリの設定 › セキュリティとプロキシ › ローカル API に作成します。このトークンを意図的に取り消した場合はオフにしてください。オンのままだと、次回の起動時に新しいトークンが作成されます。
+network:
+  8080/tcp: "Web インターフェース（ingress では不要）"

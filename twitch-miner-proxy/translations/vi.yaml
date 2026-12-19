@@ -1,0 +1,18 @@
+configuration:
+  miner_url:
+    name: "Địa chỉ miner"
+    description: >-
+      Địa chỉ bạn dùng để mở bảng điều khiển của Twitch Miner từ mạng này, ví dụ
+      http://192.168.1.10:8080 hoặc https://miner.example.com. Đường dẫn
+      con vẫn được giữ (https://example.com/miner/).
+  verify_tls:
+    name: "Kiểm tra chứng chỉ HTTPS"
+    description: >-
+      Bật theo mặc định. Chỉ tắt với địa chỉ https:// có chứng chỉ tự ký.
+  forward_ha_user:
+    name: "Bỏ qua mật khẩu miner thông qua Home Assistant"
+    description: >-
+      Tắt theo mặc định. Bật: miner đăng nhập cho bạn bằng người dùng Home
+      Assistant của bạn, không cần mật khẩu riêng. Cần đặt MINER_AUTH_HEADER,
+      MINER_PROXY_NETWORKS và MINER_AUTH_USERS của miner như tài liệu chỉ
+      ra.

@@ -1,0 +1,19 @@
+configuration:
+  miner_url:
+    name: "Miner adresi"
+    description: >-
+      Bu ağdan Kick Miner panelini açtığınız adres, örneğin
+      http://192.168.1.10:8080 veya https://miner.example.com. Bir alt yol
+      korunur (https://example.com/miner/).
+  verify_tls:
+    name: "HTTPS sertifikasını kontrol et"
+    description: >-
+      Varsayılan olarak açık. Yalnızca sertifikası kendinden imzalı bir
+      https:// adresi için kapatın.
+  forward_ha_user:
+    name: "Miner şifresini Home Assistant üzerinden atla"
+    description: >-
+      Varsayılan olarak kapalı. Açık: miner sizi kendi şifresi olmadan Home
+      Assistant kullanıcınız olarak oturum açtırır. Dokümantasyonun
+      gösterdiği gibi miner'ın MINER_AUTH_HEADER, MINER_PROXY_NETWORKS ve
+      MINER_AUTH_USERS ayarlarının yapılmasını gerektirir.

@@ -1,0 +1,19 @@
+configuration:
+  miner_url:
+    name: "Adresa mineru"
+    description: >-
+      Adresa, na které z této sítě otevíráte přehled Kick Miner, například
+      http://192.168.1.10:8080 nebo https://miner.example.com. Podcesta se
+      zachová (https://example.com/miner/).
+  verify_tls:
+    name: "Ověřit certifikát HTTPS"
+    description: >-
+      Ve výchozím stavu zapnuto. Vypněte jen pro adresu https://, jejíž
+      certifikát je podepsaný sám sebou.
+  forward_ha_user:
+    name: "Přeskočit heslo mineru přes Home Assistant"
+    description: >-
+      Ve výchozím stavu vypnuto. Zapnuto: miner vás přihlásí jako vašeho
+      uživatele Home Assistant, bez vlastního hesla. Vyžaduje nastavení
+      MINER_AUTH_HEADER, MINER_PROXY_NETWORKS a MINER_AUTH_USERS mineru,
+      jak ukazuje dokumentace.

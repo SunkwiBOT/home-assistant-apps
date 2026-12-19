@@ -1,0 +1,19 @@
+configuration:
+  miner_url:
+    name: "Minerens adresse"
+    description: >-
+      Adressen du åpner Kick Miners oversikt på fra dette nettverket, f.eks.
+      http://192.168.1.10:8080 eller https://miner.example.com. En understi
+      beholdes (https://example.com/miner/).
+  verify_tls:
+    name: "Sjekk HTTPS-sertifikatet"
+    description: >-
+      På som standard. Slå den av bare for en https://-adresse hvis
+      sertifikat er selvsignert.
+  forward_ha_user:
+    name: "Hopp over minerens passord via Home Assistant"
+    description: >-
+      Av som standard. På: mineren logger deg inn som Home
+      Assistant-brukeren din, uten eget passord. Krever at minerens
+      MINER_AUTH_HEADER, MINER_PROXY_NETWORKS og MINER_AUTH_USERS er satt
+      slik dokumentasjonen viser.

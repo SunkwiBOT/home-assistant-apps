@@ -1,0 +1,34 @@
+configuration:
+  MINER_PASSWORD:
+    name: "Heslo přehledu"
+    description: >-
+      Povinné, 12 znaků nebo více. Slouží k přímému přihlášení do přehledu
+      (přes volitelný port webového rozhraní nebo jakýkoli skript, který
+      s ním volá API). Je-li zapnuto „Přeskočit heslo pro ingress“, ingress
+      Home Assistant o něj nikdy nežádá.
+  MINER_INGRESS_TRUST:
+    name: "Přeskočit heslo pro ingress"
+    description: >-
+      Zapnuto: požadavek, který dorazí k přehledu přes ingress Home
+      Assistant (položka v postranním panelu nebo „Otevřít webové
+      rozhraní“), se přihlásí jako ten, kdo je už přihlášen do Home
+      Assistant, bez samostatného hesla. Ve výchozím stavu vypnuto. Nikdy se
+      netýká volitelného portu webového rozhraní výše ani jiného způsobu
+      přístupu k doplňku: ty heslo přehledu stále vyžadují.
+  MINER_ALLOWED_HOSTS:
+    name: "Další názvy hostitelů"
+    description: >-
+      Názvy hostitelů oddělené čárkami, na kterých může prohlížeč dosáhnout
+      i na port webového rozhraní, kromě IP adres a názvů končících na
+      .local, .home.arpa nebo .internal (vždy povoleno). Potřeba jen při
+      zapnutém tomto portu, pro název jako homeassistant.fritz.box.
+  MINER_SUPERVISOR_DISCOVERY:
+    name: "Nabídnout integraci Home Assistantu"
+    description: >-
+      Ve výchozím stavu zapnuto: při každém spuštění aplikace nabídne Home
+      Assistantu integraci Kick Miner s tokenem jen pro čtení, který pro
+      ni vytvoří v Nastavení aplikace › Zabezpečení & proxy › Lokální API.
+      Vypněte to, pokud byl tento token zrušen záměrně, jinak aplikace při
+      příštím spuštění vytvoří nový.
+network:
+  8080/tcp: "Webové rozhraní (s ingressem není potřeba)"
