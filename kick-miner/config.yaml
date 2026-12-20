@@ -1,5 +1,5 @@
 name: "Kick Miner"
-version: "1.0.0"
+version: "1.0.1"
 slug: "kick_miner"
 description: "Farm Kick Drops, channel points and level XP on as many accounts as you want, shown inside Home Assistant"
 url: "https://github.com/SunkwiBOT/kick-miner"
