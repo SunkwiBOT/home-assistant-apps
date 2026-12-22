@@ -3,6 +3,44 @@
 All notable changes to this app are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/).
 
+## 1.0.2
+
+### Features
+- An “Interface size” setting in the desktop app's settings makes the whole window larger or smaller, from 80 % to 150 %, and the app opens at that size. Ctrl with + or - changes it a step at a time and Ctrl with 0 puts it back to 100 %; in a browser, the dashboard follows the browser's own zoom.
+- Each Drop's progress bar says how many minutes are left to watch beside its count, wherever it counts minutes: 91/180 min · 89 min left.
+- Home Assistant: with the integration set up, the sidebar entries of the Kick Miner app and of its proxy app show Kick Miner's own mark instead of a stock icon, and the icon picker offers it as `kick-miner:logo`.
+- “Sync with Kick Alerts” sends what each account is doing (its state, what it watches, its campaigns' progress and its problems) to the site's miners page every 15 minutes, and at once when an account meets an error, a warning or a new problem, pauses or resumes, or when this installation is renamed, beside its stats. A new “Name shown on Kick Alerts” setting in the app settings names this installation there and in notifications, the installation type by default.
+
+### Changes
+- The channel list of an account's Channel points page selects like the Home page: “Select / Edit” shows the boxes and the same bar at the bottom of the page, with the count of ticked channels, “Edit”, “Remove” for the ticked channels (after asking), “Cancel” and “Done”.
+- A channel or an account shows as its picture and its name, never in a box: a live channel with its LIVE badge and its name as a link, in “Edit the selection”, the new account's channels, a pasted list of channels and the accounts of a token import.
+- A campaign's progress is one bar, a stretch per reward as long as its minutes. Point at a stretch, tap it or reach it from the keyboard (Tab, then the arrows) and a bubble shows that reward: its picture, name and type, its minutes, its step and whether it is done, being farmed or waiting, and for a reward finished but not claimable, why, with “Link the publisher account”. The same bar shows on the Home page, on each campaign of the farming order, which opens to each reward's own bar, and above the rewards of the campaign an account farms. A campaign's name opens it, and a reward's problem in a list is its own “Why?”, never a large notice.
+- The dashboard password, the vault's, the “No connection” page and a startup problem show the same card. Fields and outline buttons wear the same border, calmer than before and still at 3:1 against what surrounds them.
+- “Add an account” has two ways, and only these two: “Add with Miner Connect”, the browser extension for Chrome, every Chromium browser and Firefox, in one click, or the session token copied with Cookie-Editor and pasted, with Cookie-Editor's store links and a step-by-step animation of it beside the paste field. Miner Connect now comes as the browser extension only, and the tip to copy the token from the browser's developer tools is gone.
+- Home Assistant: the integration gives the same details as Twitch Miner's. The watched channel sensor lists each watched channel with its category, viewers and what it is farmed for (its `channels` held logins only before); the Drop campaign, Drop progress, next campaign, Drops to claim, accounts farming and channel points sensors carry their details as attributes; and `kick_miner.claim_drops` takes a `drop_id` to claim a single Drop. Every Home Assistant event carries its time (`at`), prediction won and prediction lost are device triggers, and the actions only offer account devices. The next campaign sensor no longer needs `drops:read`, and the integration added from the app's discovery no longer raises the read-only token repair.
+- The Home page shows the campaign each account farms as its own page does: its picture, name, game, why it is farmed and dates, the stream earning it with its viewers, then its one bar and, under it, the reward in progress with its step and minutes (“Step 2 of 3”), in the list and on the cards.
+- An account's name has its own line and its status badges always the next one, on the Home page, wide or narrow.
+- The notice of a campaign's sheet about its publisher account can be closed: closed, it leaves its question mark where it stood, which shows it again with “Link the publisher account”.
+- An account's badge names what it farms as its switches say: “Drops” while “Farm Drops” is on, whatever its channels are watched for at that moment.
+- What a points place watches once no channel of the list is live is back at the bottom of the Watch order.
+- A campaign always shows its dates, “From 12/16/26 to 12/23/26”, beside its time left: in its sheet, the Drops order, the campaign cards, the calendar, the Inventory and the campaign choosers.
+- The account column of the Home list is only as wide as its names and badges, leaving the room to the Drop.
+- A reward's row, on an account's page and in the Drops order, opens its campaign's sheet on that reward, as does the reward named under a campaign's bar on the Home page.
+- “Recent activity”, on the Home page and on an account's page, is the Journal's own table: its columns, the account's on the Home page, while they fit, and one card per event once narrower.
+- “Level & XP” sits on an account's page in its right column, under its places and above “Recent activity”, instead of at the bottom of the page, and its XP counts show their thousands.
+- For scripts and Home Assistant: `SET_MINER_NAME` sets the name shown on Kick Alerts; `SET_GLOBAL_SETTINGS` requires `interface_scale`, like every other field; `CAMPAIGN_LINK` is a new notice key; the next campaign sensor carries `starts_at`.
+
+### Fixes
+- Home Assistant: a prediction placed or decided, or a chat mention, now shows on the account's Events entity, which failed on them, and a prediction's result fires as its outcome (`prediction_won`, `prediction_lost`, `prediction_refunded`) instead of `prediction_result`. The diagnostics hide the journal's sentences and the names of chatters.
+- The Channel points page and every long list no longer freeze while opening, scrolling or waiting for a countdown.
+- Nothing moves on a page any more while its live texts change: the Home list's columns, the totals, the Drops order and the catalogue's filters stay where they are as a count, a time or a search changes, and a button waiting for its answer keeps its size.
+- An account watching a Drop's stream while its channel list is empty, or none of it is live, no longer says it has nothing to watch: its channel points side says “No channel for channel points” and why.
+- In the list a “+N” opens, a row lights up under the pointer only when its name is a link.
+- A reason a farm row is off is written whole on its tag, on more lines if needed, instead of cut.
+- The cross of a channel in a new account's setup, and of a line in a token import, reads “Remove” and the name to screen readers.
+- Home Assistant: the integration's diagnostics file no longer holds the accounts' ids nor their own channels.
+- Home Assistant: the Kick Miner app announcing itself again no longer replaces a token you typed (a Control one), whether you added the integration by hand or gave it that token when reconfiguring it or signing in again.
+
 ## 1.0.1
 
 ### Features
