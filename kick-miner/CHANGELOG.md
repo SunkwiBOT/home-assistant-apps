@@ -3,6 +3,12 @@
 All notable changes to this app are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/).
 
+## 1.0.3
+
+### Fixed
+- Scrolling up a long list, like Channel points, no longer jumps back down.
+- A long list no longer uses the processor for nothing while you are not scrolling.
+
 ## 1.0.2
 
 ### New
