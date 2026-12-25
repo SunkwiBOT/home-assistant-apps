@@ -50,6 +50,15 @@ Home Assistant-apper for [Twitch Miner](https://github.com/SunkwiBOT/twitch-mine
 [Kick Miner](https://github.com/SunkwiBOT/kick-miner) og
 [Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop).
 
+## Hvilken trenger jeg?
+
+| App | Integrasjon |
+|---|---|
+| Kjører Twitch Miner eller Kick Miner på maskinen med Home Assistant. Krever Home Assistant OS. | Viser og styrer Twitch Miner eller Kick Miner i Home Assistant, uansett hvor det kjører: i appen, i Docker, på en NAS eller på en annen datamaskin. |
+| [![App Twitch Miner eller Kick Miner](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps) | Twitch Miner<br>[![Integrasjon Twitch Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-twitch-miner&category=integration)<br>Kick Miner<br>[![Integrasjon Kick Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-kick-miner&category=integration) |
+
+De fungerer sammen: appen kjører Twitch Miner eller Kick Miner, og integrasjonen henter kontoene inn i dashbordene og automasjonene dine.
+
 ## Legg til repositoriet
 
 [![Åpne Home Assistant-instansen din og vis Kodelager-dialogen med dette repositoriet forhåndsutfylt.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps)

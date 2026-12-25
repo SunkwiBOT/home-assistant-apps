@@ -50,6 +50,15 @@
 [Kick Miner](https://github.com/SunkwiBOT/kick-miner),
 [Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop)을 위한 Home Assistant 앱이에요.
 
+## 어느 것이 필요한가요?
+
+| 앱 | 통합 구성요소 |
+|---|---|
+| Home Assistant가 실행되는 기기에서 Twitch Miner 또는 Kick Miner 프로그램을 실행해요. Home Assistant OS가 필요해요. | Twitch Miner 또는 Kick Miner 프로그램이 앱, Docker, NAS, 다른 컴퓨터 중 어디에서 실행되든 Home Assistant에서 보여 주고 제어해요. |
+| [![앱 Twitch Miner 또는 Kick Miner](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps) | Twitch Miner<br>[![통합 구성요소 Twitch Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-twitch-miner&category=integration)<br>Kick Miner<br>[![통합 구성요소 Kick Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-kick-miner&category=integration) |
+
+함께 쓸 수 있어요. 앱은 Twitch Miner 또는 Kick Miner 프로그램을 실행하고, 통합 구성요소는 그 계정을 대시보드와 자동화로 가져와요.
+
 ## 저장소 추가
 
 [![내 Home Assistant를 열고 이 저장소가 미리 채워진 저장소 대화상자를 표시해요.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps)

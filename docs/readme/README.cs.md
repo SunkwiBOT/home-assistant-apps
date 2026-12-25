@@ -50,6 +50,15 @@ Aplikace Home Assistant pro [Twitch Miner](https://github.com/SunkwiBOT/twitch-m
 [Kick Miner](https://github.com/SunkwiBOT/kick-miner) a
 [Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop).
 
+## Potřebuji aplikaci, nebo integraci?
+
+| Aplikace | Integrace |
+|---|---|
+| Spouští Twitch Miner nebo Kick Miner na zařízení s Home Assistant. Vyžaduje Home Assistant OS. | Zobrazuje Twitch Miner nebo Kick Miner v Home Assistant a ovládá ho, ať běží kdekoli: v aplikaci, v Dockeru, na NAS nebo na jiném počítači. |
+| [![Aplikace Twitch Miner nebo Kick Miner](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps) | Twitch Miner<br>[![Integrace Twitch Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-twitch-miner&category=integration)<br>Kick Miner<br>[![Integrace Kick Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-kick-miner&category=integration) |
+
+Fungují společně: aplikace spouští Twitch Miner nebo Kick Miner a integrace přidává jeho účty do vašich ovládacích panelů a automatizací.
+
 ## Přidat repozitář
 
 [![Otevřete svou instanci Home Assistant a zobrazte dialog Úložiště, s tímto repozitářem předvyplněným.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps)

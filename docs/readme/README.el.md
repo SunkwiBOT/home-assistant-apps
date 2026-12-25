@@ -50,6 +50,15 @@
 το [Kick Miner](https://github.com/SunkwiBOT/kick-miner) και
 το [Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop).
 
+## Ποιο χρειάζομαι;
+
+| Εφαρμογή | Ενσωμάτωση |
+|---|---|
+| Εκτελεί το Twitch Miner ή Kick Miner στο μηχάνημα του Home Assistant. Απαιτεί Home Assistant OS. | Δείχνει και ελέγχει το Twitch Miner ή Kick Miner στο Home Assistant, όπου κι αν εκτελείται: στην εφαρμογή, στο Docker, σε NAS ή σε άλλον υπολογιστή. |
+| [![Εφαρμογή Twitch Miner ή Kick Miner](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps) | Twitch Miner<br>[![Ενσωμάτωση Twitch Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-twitch-miner&category=integration)<br>Kick Miner<br>[![Ενσωμάτωση Kick Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-kick-miner&category=integration) |
+
+Λειτουργούν μαζί: η εφαρμογή εκτελεί το Twitch Miner ή Kick Miner και η ενσωμάτωση φέρνει τους λογαριασμούς του στους πίνακες ελέγχου και στους αυτοματισμούς σας.
+
 ## Προσθήκη του αποθετηρίου
 
 [![Ανοίξτε την εγκατάστασή σας Home Assistant και εμφανίστε τον διάλογο Αποθετήρια, με αυτό το αποθετήριο προσυμπληρωμένο.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps)

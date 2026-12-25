@@ -50,6 +50,15 @@
 [Kick Miner](https://github.com/SunkwiBOT/kick-miner) та
 [Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop).
 
+## Що мені потрібно?
+
+| Застосунок | Інтеграція |
+|---|---|
+| Запускає Twitch Miner або Kick Miner на пристрої з Home Assistant. Потрібна Home Assistant OS. | Показує Twitch Miner або Kick Miner у Home Assistant і керує ним, хоч би де він працював: у застосунку, у Docker, на NAS чи на іншому комп’ютері. |
+| [![Застосунок Twitch Miner або Kick Miner](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps) | Twitch Miner<br>[![Інтеграція Twitch Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-twitch-miner&category=integration)<br>Kick Miner<br>[![Інтеграція Kick Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-kick-miner&category=integration) |
+
+Вони працюють разом: застосунок запускає Twitch Miner або Kick Miner, а інтеграція додає його акаунти до ваших панелей і автоматизацій.
+
 ## Додати репозиторій
 
 [![Відкрийте ваш Home Assistant і покажіть діалог Репозиторії із уже заповненим цим репозиторієм.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps)

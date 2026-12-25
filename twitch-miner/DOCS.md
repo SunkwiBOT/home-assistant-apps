@@ -31,7 +31,7 @@ was refused (a missing or example password, an invalid option) and what to set o
 
 The `twitch_miner` integration is a custom one, not built into Home Assistant: install it
 first from the
-[Marketplace](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=twitch-miner&category=integration)
+[Marketplace](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-twitch-miner&category=integration)
 (see the
 [integration's own docs](https://github.com/SunkwiBOT/twitch-miner/blob/main/docs/HOME-ASSISTANT.md#install)
 for the steps by hand). Once it is installed and the app has started, it tells the
@@ -53,10 +53,13 @@ token is refused and the integration raises a Repair saying so.
 
 ## Sidebar icon and title
 
-The sidebar entry's icon and title come from the app itself: Home Assistant cannot
-change them (the app's page only lets you show or hide the entry with **Show in
-sidebar**). For another icon or name, install the community **Custom Sidebar** frontend
-plugin from the Marketplace.
+Once the [Twitch Miner integration](https://github.com/SunkwiBOT/home-assistant-twitch-miner) is
+set up, the sidebar entry shows Twitch Miner's own icon. Reload the Home Assistant pages that
+were already open to see it.
+
+For another title, or an icon of your choice, install the community **Custom Sidebar**
+frontend plugin from the Marketplace. Home Assistant itself only lets you show or hide
+the entry, with **Show in sidebar** on the app's page.
 
 ## How your data persists
 

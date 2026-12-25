@@ -50,6 +50,15 @@
 [Kick Miner](https://github.com/SunkwiBOT/kick-miner) 和
 [Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop) 的 Home Assistant 应用。
 
+## 我需要哪一个？
+
+| 应用 | 集成 |
+|---|---|
+| 在运行 Home Assistant 的设备上运行 Twitch Miner或Kick Miner。需要 Home Assistant OS。 | 在 Home Assistant 中显示和控制 Twitch Miner或Kick Miner，无论它在哪里运行：应用、Docker、NAS 或其他电脑。 |
+| [![应用 Twitch Miner或Kick Miner](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps) | Twitch Miner<br>[![集成 Twitch Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-twitch-miner&category=integration)<br>Kick Miner<br>[![集成 Kick Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-kick-miner&category=integration) |
+
+两者可以一起使用：应用负责运行 Twitch Miner或Kick Miner，集成则把它的账号带到您的仪表盘和自动化中。
+
 ## 添加仓库
 
 [![打开你的 Home Assistant 并显示已预填此仓库的仓库对话框。](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps)

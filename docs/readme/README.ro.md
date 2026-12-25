@@ -50,6 +50,15 @@ Aplicații Home Assistant pentru [Twitch Miner](https://github.com/SunkwiBOT/twi
 [Kick Miner](https://github.com/SunkwiBOT/kick-miner) și
 [Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop).
 
+## De care am nevoie?
+
+| Aplicație | Integrare |
+|---|---|
+| Rulează Twitch Miner sau Kick Miner pe dispozitivul cu Home Assistant. Necesită Home Assistant OS. | Afișează și controlează Twitch Miner sau Kick Miner în Home Assistant, oriunde ar rula: în aplicație, în Docker, pe un NAS sau pe alt computer. |
+| [![Aplicație Twitch Miner sau Kick Miner](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps) | Twitch Miner<br>[![Integrare Twitch Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-twitch-miner&category=integration)<br>Kick Miner<br>[![Integrare Kick Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-kick-miner&category=integration) |
+
+Funcționează împreună: aplicația rulează Twitch Miner sau Kick Miner, iar integrarea aduce conturile lui în panourile și automatizările tale.
+
 ## Adaugă depozitul
 
 [![Deschide instanța ta de Home Assistant și afișează fereastra Repositories, cu acest depozit precompletat.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps)

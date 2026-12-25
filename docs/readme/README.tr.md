@@ -50,6 +50,15 @@
 [Kick Miner](https://github.com/SunkwiBOT/kick-miner) ve
 [Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop) için Home Assistant uygulamaları.
 
+## Hangisine ihtiyacım var?
+
+| Uygulama | Entegrasyon |
+|---|---|
+| Twitch Miner veya Kick Miner programını Home Assistant'ın çalıştığı makinede çalıştırır. Home Assistant OS gerektirir. | Twitch Miner veya Kick Miner programını, nerede çalışırsa çalışsın (uygulama, Docker, NAS veya başka bir bilgisayar), Home Assistant'ta gösterir ve denetler. |
+| [![Uygulama Twitch Miner veya Kick Miner](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps) | Twitch Miner<br>[![Entegrasyon Twitch Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-twitch-miner&category=integration)<br>Kick Miner<br>[![Entegrasyon Kick Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-kick-miner&category=integration) |
+
+Birlikte çalışırlar: uygulama Twitch Miner veya Kick Miner programını çalıştırır, entegrasyon da hesaplarını panellerinize ve otomasyonlarınıza getirir.
+
 ## Depoyu ekle
 
 [![Home Assistant örneğinizi açın ve bu depo önceden doldurulmuş olarak Depolar iletişim kutusunu gösterin.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps)

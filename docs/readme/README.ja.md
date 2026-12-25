@@ -50,6 +50,15 @@
 [Kick Miner](https://github.com/SunkwiBOT/kick-miner)、
 [Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop) 向けの Home Assistant アプリです。
 
+## どちらが必要ですか？
+
+| アプリ | 統合 |
+|---|---|
+| Home Assistant が動いているマシンで Twitch Miner または Kick Miner を実行します。Home Assistant OS が必要です。 | Twitch Miner または Kick Miner がどこで動いていても（アプリ、Docker、NAS、別のコンピューター）、Home Assistant に表示して操作できます。 |
+| [![アプリ Twitch Miner または Kick Miner](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps) | Twitch Miner<br>[![統合 Twitch Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-twitch-miner&category=integration)<br>Kick Miner<br>[![統合 Kick Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-kick-miner&category=integration) |
+
+両方を一緒に使えます。アプリが Twitch Miner または Kick Miner を実行し、統合がそのアカウントをダッシュボードとオートメーションに取り込みます。
+
 ## リポジトリを追加
 
 [![Home Assistant を開き、このリポジトリがあらかじめ入力されたリポジトリダイアログを表示します。](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps)

@@ -50,6 +50,15 @@ Home Assistant-apps voor [Twitch Miner](https://github.com/SunkwiBOT/twitch-mine
 [Kick Miner](https://github.com/SunkwiBOT/kick-miner) en
 [Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop).
 
+## Welke heb ik nodig?
+
+| App | Integratie |
+|---|---|
+| Draait Twitch Miner of Kick Miner op de machine van Home Assistant. Vereist Home Assistant OS. | Toont en bedient Twitch Miner of Kick Miner in Home Assistant, waar het ook draait: in de app, in Docker, op een NAS of op een andere computer. |
+| [![App Twitch Miner of Kick Miner](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps) | Twitch Miner<br>[![Integratie Twitch Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-twitch-miner&category=integration)<br>Kick Miner<br>[![Integratie Kick Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-kick-miner&category=integration) |
+
+Ze werken samen: de app draait Twitch Miner of Kick Miner en de integratie brengt de accounts ervan naar je dashboards en automatiseringen.
+
 ## Repository toevoegen
 
 [![Open je Home Assistant-installatie en toon het dialoogvenster Repositories, met deze repository al ingevuld.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps)

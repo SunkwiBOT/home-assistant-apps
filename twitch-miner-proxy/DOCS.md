@@ -43,10 +43,13 @@ that is not `http://` or `https://`, or a host name Home Assistant cannot resolv
 
 ## Sidebar icon and title
 
-The sidebar entry's icon and title come from the app itself: Home Assistant cannot
-change them (the app's page only lets you show or hide the entry with **Show in
-sidebar**). For another icon or name, install the community **Custom Sidebar** frontend
-plugin from the Marketplace.
+Once the [Twitch Miner integration](https://github.com/SunkwiBOT/home-assistant-twitch-miner) is
+set up, the sidebar entry shows Twitch Miner's own icon. Reload the Home Assistant pages that
+were already open to see it.
+
+For another title, or an icon of your choice, install the community **Custom Sidebar**
+frontend plugin from the Marketplace. Home Assistant itself only lets you show or hide
+the entry, with **Show in sidebar** on the app's page.
 
 ## Options
 

@@ -50,6 +50,15 @@
 [Kick Miner](https://github.com/SunkwiBOT/kick-miner) และ
 [Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop)
 
+## ฉันต้องใช้อันไหน
+
+| แอป | การผสานรวม |
+|---|---|
+| เรียกใช้ Twitch Miner หรือ Kick Miner บนเครื่องที่ติดตั้ง Home Assistant ต้องใช้ Home Assistant OS | แสดงและควบคุม Twitch Miner หรือ Kick Miner ใน Home Assistant ไม่ว่าจะทำงานอยู่ที่ใด ทั้งในแอป, Docker, NAS หรือคอมพิวเตอร์เครื่องอื่น |
+| [![แอป Twitch Miner หรือ Kick Miner](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps) | Twitch Miner<br>[![การผสานรวม Twitch Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-twitch-miner&category=integration)<br>Kick Miner<br>[![การผสานรวม Kick Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-kick-miner&category=integration) |
+
+ใช้ร่วมกันได้ แอปเรียกใช้ Twitch Miner หรือ Kick Miner ส่วนการผสานรวมนำบัญชีมาไว้ในแดชบอร์ดและระบบอัตโนมัติของคุณ
+
 ## เพิ่มที่เก็บโค้ด
 
 [![เปิด Home Assistant ของคุณและแสดงกล่องโต้ตอบ Repositories โดยกรอกที่เก็บโค้ดนี้ไว้ล่วงหน้า.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps)

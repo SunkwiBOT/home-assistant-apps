@@ -50,6 +50,15 @@ Aplikasi Home Assistant untuk [Twitch Miner](https://github.com/SunkwiBOT/twitch
 [Kick Miner](https://github.com/SunkwiBOT/kick-miner), dan
 [Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop).
 
+## Mana yang saya perlukan?
+
+| Aplikasi | Integrasi |
+|---|---|
+| Menjalankan Twitch Miner atau Kick Miner di mesin Home Assistant. Memerlukan Home Assistant OS. | Menampilkan dan mengontrol Twitch Miner atau Kick Miner di Home Assistant, di mana pun ia berjalan: di aplikasi, Docker, NAS, atau komputer lain. |
+| [![Aplikasi Twitch Miner atau Kick Miner](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps) | Twitch Miner<br>[![Integrasi Twitch Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-twitch-miner&category=integration)<br>Kick Miner<br>[![Integrasi Kick Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-kick-miner&category=integration) |
+
+Keduanya bekerja bersama: aplikasi menjalankan Twitch Miner atau Kick Miner, dan integrasi membawa akun-akunnya ke dasbor dan otomasi Anda.
+
 ## Tambahkan repositori
 
 [![Buka instance Home Assistant Anda dan tampilkan dialog Repositori, dengan repositori ini sudah terisi.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps)

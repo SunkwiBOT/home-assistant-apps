@@ -50,6 +50,15 @@
 [Kick Miner](https://github.com/SunkwiBOT/kick-miner) và
 [Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop).
 
+## Tôi cần cái nào?
+
+| Ứng dụng | Tích hợp |
+|---|---|
+| Chạy Twitch Miner hoặc Kick Miner trên máy cài Home Assistant. Cần có Home Assistant OS. | Hiển thị và điều khiển Twitch Miner hoặc Kick Miner trong Home Assistant, dù nó chạy ở đâu: trong ứng dụng, Docker, NAS hay một máy tính khác. |
+| [![Ứng dụng Twitch Miner hoặc Kick Miner](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps) | Twitch Miner<br>[![Tích hợp Twitch Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-twitch-miner&category=integration)<br>Kick Miner<br>[![Tích hợp Kick Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-kick-miner&category=integration) |
+
+Hai thứ hoạt động cùng nhau: ứng dụng chạy Twitch Miner hoặc Kick Miner, còn tích hợp đưa các tài khoản của nó vào bảng điều khiển và tự động hóa của bạn.
+
 ## Thêm kho lưu trữ
 
 [![Mở Home Assistant của bạn và hiển thị hộp thoại Kho lưu trữ với kho lưu trữ này đã được điền sẵn.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps)

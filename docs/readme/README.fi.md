@@ -50,6 +50,15 @@ Home Assistant -sovelluksia: [Twitch Miner](https://github.com/SunkwiBOT/twitch-
 [Kick Miner](https://github.com/SunkwiBOT/kick-miner) ja
 [Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop).
 
+## Kumman tarvitsen?
+
+| Sovellus | Integraatio |
+|---|---|
+| Ajaa ohjelmaa Twitch Miner tai Kick Miner Home Assistant -koneella. Vaatii Home Assistant OS:n. | Näyttää ohjelman Twitch Miner tai Kick Miner Home Assistantissa ja ohjaa sitä, missä tahansa se toimii: sovelluksessa, Dockerissa, NAS-palvelimella tai toisella tietokoneella. |
+| [![Sovellus Twitch Miner tai Kick Miner](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps) | Twitch Miner<br>[![Integraatio Twitch Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-twitch-miner&category=integration)<br>Kick Miner<br>[![Integraatio Kick Miner](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=SunkwiBOT&repository=home-assistant-kick-miner&category=integration) |
+
+Ne toimivat yhdessä: sovellus ajaa ohjelmaa Twitch Miner tai Kick Miner, ja integraatio tuo sen tilit hallintapaneeleihisi ja automaatioihisi.
+
 ## Lisää tietovarasto
 
 [![Avaa Home Assistant -asennuksesi ja näytä Tietovarastot-valintaikkuna tämä tietovarasto valmiiksi täytettynä.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FSunkwiBOT%2Fhome-assistant-apps)
