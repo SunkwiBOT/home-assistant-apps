@@ -1,5 +1,5 @@
 name: "Twitch Miner"
-version: "2.1.0"
+version: "2.2.0"
 slug: "twitch_miner"
 description: "Farm Twitch Drops, badges and channel points on as many accounts as you want, shown inside Home Assistant"
 url: "https://github.com/SunkwiBOT/twitch-miner"
