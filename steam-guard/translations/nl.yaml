@@ -1,0 +1,26 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Serverwachtwoord"
+    description: >-
+      Verplicht, 12 tekens of meer. Opent de pagina van de app. Het is niet
+      het kluiswachtwoord, dat je in de app zelf kiest en dat je
+      authenticators versleutelt: gebruik twee verschillende. Met "Wachtwoord
+      overslaan voor ingress" aan vraagt alleen de optionele webinterfacepoort
+      er nog om.
+  SGD_INGRESS_TRUST:
+    name: "Wachtwoord overslaan voor ingress"
+    description: >-
+      Aan: de pagina die via de ingress van Home Assistant wordt geopend (het
+      item in de zijbalk, of "Web-UI openen") vraagt niet om het
+      serverwachtwoord, omdat je al bij Home Assistant bent aangemeld. Het
+      kluiswachtwoord wordt nog steeds gevraagd. Standaard uit. Geldt nooit
+      voor de optionele webinterfacepoort.
+  SGD_ALLOWED_HOSTS:
+    name: "Extra hostnamen"
+    description: >-
+      Door komma's gescheiden hostnamen waarop een browser ook de
+      webinterfacepoort mag bereiken, naast IP-adressen en namen die eindigen
+      op .local, .home.arpa of .internal (altijd toegestaan). Alleen nodig met
+      die poort aan, voor een naam zoals homeassistant.fritz.box.
+network:
+  8080/tcp: "Webinterface (niet nodig met ingress)"

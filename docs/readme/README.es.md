@@ -43,10 +43,12 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/twitch-miner/main/docs/media/en/home-assistant.avif" alt="Twitch Miner: la entrada de la barra lateral en Home Assistant y, después, su panel">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/kick-miner/main/docs/media/en/home-assistant.avif" alt="Kick Miner: la entrada de la barra lateral en Home Assistant y, después, su panel">
+  <img src="https://raw.githubusercontent.com/SunkwiBOT/steam-guard-desktop/main/docs/media/en/home-assistant.avif" alt="Steam Guard Desktop: la caja fuerte desbloqueada en la barra lateral de Home Assistant y, después, los mismos códigos en un móvil">
 </p>
 
-Aplicaciones de Home Assistant para [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner) y
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner).
+Aplicaciones de Home Assistant para [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner),
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner) y
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop).
 
 ## Añadir el repositorio
 
@@ -63,14 +65,14 @@ Las aplicaciones de abajo aparecen entonces en la tienda, bajo el nombre de este
 
 ## ¿Qué aplicación?
 
-| Twitch Miner o Kick Miner corre… | Instalar |
+| Quieres… | Instalar |
 |---|---|
-| en el propio Home Assistant | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
-| en otra máquina (NAS, PC, servidor) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| Twitch Miner o Kick Miner, en el propio Home Assistant | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
+| Twitch Miner o Kick Miner, ya en otra máquina (NAS, PC, servidor) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| tus códigos y confirmaciones de Steam Guard | <img src="../../steam-guard/icon.png" width="20" height="20" alt=""> **Steam Guard Desktop** |
 
-Cada aplicación muestra el panel completo de Twitch Miner o Kick Miner dentro de Home Assistant, desde
-la barra lateral, en directo, y desde cualquier lugar donde Home Assistant sea
-alcanzable.
+Cada aplicación muestra su interfaz completa dentro de Home Assistant, desde la barra lateral, en
+directo, y desde cualquier lugar donde Home Assistant sea alcanzable.
 
 ## Aplicaciones
 
@@ -98,8 +100,15 @@ Muestra un [Kick Miner](https://github.com/SunkwiBOT/kick-miner) que ya corre en
 
 [Documentación](../../kick-miner-proxy/DOCS.md) · [Changelog](../../kick-miner-proxy/CHANGELOG.md)
 
+### <img src="../../steam-guard/icon.png" width="32" height="32" alt=""> [Steam Guard Desktop](../../steam-guard/)
+
+Tus códigos Steam Guard, intercambios y confirmaciones del mercado, para todas tus cuentas, dentro de Home Assistant.
+
+[Documentación](../../steam-guard/DOCS.md) · [Changelog](../../steam-guard/CHANGELOG.md)
+
 ## Soporte
 
 Informa de un problema en el propio repositorio de la aplicación:
 [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner/issues) ·
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues).
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues) ·
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop/issues).

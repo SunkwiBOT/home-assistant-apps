@@ -1,0 +1,42 @@
+name: "Steam Guard Desktop"
+version: "1.2.0"
+slug: "steam_guard"
+description: "Steam Guard codes, trades and market confirmations for all your accounts, shown inside Home Assistant"
+url: "https://github.com/SunkwiBOT/steam-guard-desktop"
+# ! amd64 and aarch64 only: the published image has no other build.
+arch:
+  - amd64
+  - aarch64
+# ! The image has no shell (`FROM scratch`, a single static Rust binary): there is
+# no bashio to read /data/options.json, so options are passed as environment
+# variables instead.
+legacy: true
+# ! No `image:`: Home Assistant builds the Dockerfile on top of the release image
+# it names directly, so the app can write the root-owned /data.
+ingress: true
+ingress_port: 8080
+# ! Technical logs only: no state a restore needs.
+backup_exclude:
+  - "logs/*"
+# ! Cold: the Supervisor stops the app for the few seconds its own backup
+# takes, so the database it copies is never mid-write.
+backup: cold
+# ! The app never calls the Supervisor: this keeps an API token it has no use
+# for out of its environment.
+supervisor_api_tcp: false
+panel_icon: "mdi:shield-key"
+panel_title: "Steam Guard"
+# ! Off by default: Home Assistant's own ingress already shows the interface.
+# SGD_PASSWORD is always required on this port, whatever SGD_INGRESS_TRUST says.
+ports:
+  8080/tcp: null
+ports_description:
+  8080/tcp: "Web interface (not needed with ingress)"
+options:
+  SGD_PASSWORD: ""
+  SGD_INGRESS_TRUST: false
+  SGD_ALLOWED_HOSTS: ""
+schema:
+  SGD_PASSWORD: "password(12,)"
+  SGD_INGRESS_TRUST: "bool"
+  SGD_ALLOWED_HOSTS: "str?"

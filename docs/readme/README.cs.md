@@ -43,10 +43,12 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/twitch-miner/main/docs/media/en/home-assistant.avif" alt="Twitch Miner: položka v postranním panelu Home Assistant, poté jeho přehled">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/kick-miner/main/docs/media/en/home-assistant.avif" alt="Kick Miner: položka v postranním panelu Home Assistant, poté jeho přehled">
+  <img src="https://raw.githubusercontent.com/SunkwiBOT/steam-guard-desktop/main/docs/media/en/home-assistant.avif" alt="Steam Guard Desktop: trezor odemčený v postranním panelu Home Assistant, pak stejné kódy na telefonu">
 </p>
 
-Aplikace Home Assistant pro [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner) a
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner).
+Aplikace Home Assistant pro [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner),
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner) a
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop).
 
 ## Přidat repozitář
 
@@ -63,13 +65,14 @@ Aplikace níže se pak objeví v obchodě pod názvem tohoto repozitáře.
 
 ## Která aplikace?
 
-| Twitch Miner nebo Kick Miner běží… | Instalace |
+| Chcete… | Instalace |
 |---|---|
-| přímo na Home Assistant | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
-| na jiném zařízení (NAS, PC, server) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| Twitch Miner nebo Kick Miner, přímo na Home Assistant | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
+| Twitch Miner nebo Kick Miner, už na jiném zařízení (NAS, PC, server) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| své kódy a potvrzení Steam Guard | <img src="../../steam-guard/icon.png" width="20" height="20" alt=""> **Steam Guard Desktop** |
 
-Každá aplikace zobrazuje celý přehled Twitch Miner nebo Kick Miner uvnitř Home Assistant, z postranního
-panelu, živě, a odkudkoli, kam samotný Home Assistant dosáhne.
+Každá aplikace zobrazuje své celé rozhraní uvnitř Home Assistant, z postranního panelu, živě, a
+odkudkoli, kam samotný Home Assistant dosáhne.
 
 ## Aplikace
 
@@ -97,8 +100,15 @@ Zobrazuje [Kick Miner](https://github.com/SunkwiBOT/kick-miner), který už bě�
 
 [Dokumentace](../../kick-miner-proxy/DOCS.md) · [Changelog](../../kick-miner-proxy/CHANGELOG.md)
 
+### <img src="../../steam-guard/icon.png" width="32" height="32" alt=""> [Steam Guard Desktop](../../steam-guard/)
+
+Vaše kódy Steam Guard, obchody a potvrzení z tržiště, pro všechny vaše účty, v Home Assistant.
+
+[Dokumentace](../../steam-guard/DOCS.md) · [Changelog](../../steam-guard/CHANGELOG.md)
+
 ## Podpora
 
 Nahlaste problém přímo v repozitáři dané aplikace:
 [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner/issues) ·
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues).
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues) ·
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop/issues).

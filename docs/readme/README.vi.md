@@ -43,10 +43,12 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/twitch-miner/main/docs/media/en/home-assistant.avif" alt="Twitch Miner: mục trên thanh bên trong Home Assistant, sau đó là bảng điều khiển của nó">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/kick-miner/main/docs/media/en/home-assistant.avif" alt="Kick Miner: mục trên thanh bên trong Home Assistant, sau đó là bảng điều khiển của nó">
+  <img src="https://raw.githubusercontent.com/SunkwiBOT/steam-guard-desktop/main/docs/media/en/home-assistant.avif" alt="Steam Guard Desktop: kho được mở khóa trong thanh bên của Home Assistant, sau đó là các mã đó trên điện thoại">
 </p>
 
-Ứng dụng Home Assistant cho [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner) và
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner).
+Ứng dụng Home Assistant cho [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner),
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner) và
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop).
 
 ## Thêm kho lưu trữ
 
@@ -63,13 +65,14 @@ Các ứng dụng bên dưới sẽ xuất hiện trong cửa hàng, dưới tê
 
 ## Chọn ứng dụng nào?
 
-| Twitch Miner hoặc Kick Miner chạy ở đâu… | Cài đặt |
+| Bạn muốn… | Cài đặt |
 |---|---|
-| ngay trên Home Assistant | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
-| trên máy khác (NAS, PC, máy chủ) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| Twitch Miner hoặc Kick Miner, ngay trên Home Assistant | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
+| Twitch Miner hoặc Kick Miner, đã chạy sẵn trên máy khác (NAS, PC, máy chủ) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| mã và xác nhận Steam Guard của bạn | <img src="../../steam-guard/icon.png" width="20" height="20" alt=""> **Steam Guard Desktop** |
 
-Mỗi ứng dụng hiển thị toàn bộ bảng điều khiển của Twitch Miner hoặc Kick Miner bên trong Home Assistant,
-từ thanh bên, trực tiếp, và từ bất kỳ đâu chính Home Assistant có thể truy cập được.
+Mỗi ứng dụng hiển thị toàn bộ giao diện của mình bên trong Home Assistant, từ thanh bên, trực tiếp,
+và từ bất kỳ đâu chính Home Assistant có thể truy cập được.
 
 ## Ứng dụng
 
@@ -97,8 +100,15 @@ Hiển thị một [Kick Miner](https://github.com/SunkwiBOT/kick-miner) đã ch
 
 [Tài liệu](../../kick-miner-proxy/DOCS.md) · [Changelog](../../kick-miner-proxy/CHANGELOG.md)
 
+### <img src="../../steam-guard/icon.png" width="32" height="32" alt=""> [Steam Guard Desktop](../../steam-guard/)
+
+Mã Steam Guard, giao dịch và xác nhận trên chợ, cho mọi tài khoản của bạn, ngay trong Home Assistant.
+
+[Tài liệu](../../steam-guard/DOCS.md) · [Changelog](../../steam-guard/CHANGELOG.md)
+
 ## Hỗ trợ
 
 Báo cáo sự cố trên chính kho lưu trữ của ứng dụng:
 [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner/issues) ·
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues).
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues) ·
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop/issues).

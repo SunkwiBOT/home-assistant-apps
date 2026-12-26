@@ -43,10 +43,12 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/twitch-miner/main/docs/media/en/home-assistant.avif" alt="Twitch Miner: η καταχώριση στην πλαϊνή μπάρα του Home Assistant, και μετά ο πίνακάς του">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/kick-miner/main/docs/media/en/home-assistant.avif" alt="Kick Miner: η καταχώριση στην πλαϊνή μπάρα του Home Assistant, και μετά ο πίνακάς του">
+  <img src="https://raw.githubusercontent.com/SunkwiBOT/steam-guard-desktop/main/docs/media/en/home-assistant.avif" alt="Steam Guard Desktop: το θησαυροφυλάκιο ξεκλειδώνει στην πλαϊνή στήλη του Home Assistant, και μετά οι ίδιοι κωδικοί σε ένα τηλέφωνο">
 </p>
 
-Εφαρμογές Home Assistant για το [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner) και
-το [Kick Miner](https://github.com/SunkwiBOT/kick-miner).
+Εφαρμογές Home Assistant για το [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner),
+το [Kick Miner](https://github.com/SunkwiBOT/kick-miner) και
+το [Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop).
 
 ## Προσθήκη του αποθετηρίου
 
@@ -63,14 +65,14 @@ https://github.com/SunkwiBOT/home-assistant-apps
 
 ## Ποια εφαρμογή;
 
-| Ο Twitch Miner ή ο Kick Miner τρέχει… | Εγκατάσταση |
+| Θέλετε… | Εγκατάσταση |
 |---|---|
-| στο ίδιο το Home Assistant | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
-| σε άλλη συσκευή (NAS, PC, διακομιστής) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| Twitch Miner ή Kick Miner, στο ίδιο το Home Assistant | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
+| Twitch Miner ή Kick Miner, ήδη σε άλλη συσκευή (NAS, PC, διακομιστής) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| τους κωδικούς και τις επιβεβαιώσεις Steam Guard σας | <img src="../../steam-guard/icon.png" width="20" height="20" alt=""> **Steam Guard Desktop** |
 
-Κάθε εφαρμογή εμφανίζει τον πλήρη πίνακα του Twitch Miner ή του Kick Miner μέσα στο Home Assistant, από
-την πλαϊνή μπάρα, ζωντανά, και από οπουδήποτε είναι προσβάσιμο το ίδιο το Home
-Assistant.
+Κάθε εφαρμογή εμφανίζει την πλήρη διεπαφή της μέσα στο Home Assistant, από την πλαϊνή μπάρα,
+ζωντανά, και από οπουδήποτε είναι προσβάσιμο το ίδιο το Home Assistant.
 
 ## Εφαρμογές
 
@@ -98,8 +100,15 @@ Assistant.
 
 [Τεκμηρίωση](../../kick-miner-proxy/DOCS.md) · [Changelog](../../kick-miner-proxy/CHANGELOG.md)
 
+### <img src="../../steam-guard/icon.png" width="32" height="32" alt=""> [Steam Guard Desktop](../../steam-guard/)
+
+Οι κωδικοί Steam Guard, οι ανταλλαγές και οι επιβεβαιώσεις της αγοράς, για όλους τους λογαριασμούς σας, μέσα στο Home Assistant.
+
+[Τεκμηρίωση](../../steam-guard/DOCS.md) · [Changelog](../../steam-guard/CHANGELOG.md)
+
 ## Υποστήριξη
 
 Αναφέρετε ένα πρόβλημα στο ίδιο το αποθετήριο της εφαρμογής:
 [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner/issues) ·
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues).
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues) ·
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop/issues).

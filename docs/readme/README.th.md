@@ -43,10 +43,12 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/twitch-miner/main/docs/media/en/home-assistant.avif" alt="Twitch Miner: รายการในแถบด้านข้างของ Home Assistant แล้วตามด้วยแดชบอร์ดของมัน">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/kick-miner/main/docs/media/en/home-assistant.avif" alt="Kick Miner: รายการในแถบด้านข้างของ Home Assistant แล้วตามด้วยแดชบอร์ดของมัน">
+  <img src="https://raw.githubusercontent.com/SunkwiBOT/steam-guard-desktop/main/docs/media/en/home-assistant.avif" alt="Steam Guard Desktop: ปลดล็อกตู้นิรภัยในแถบด้านข้างของ Home Assistant แล้วดูรหัสเดียวกันบนโทรศัพท์">
 </p>
 
-แอป Home Assistant สำหรับ [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner) และ
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner)
+แอป Home Assistant สำหรับ [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner),
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner) และ
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop)
 
 ## เพิ่มที่เก็บโค้ด
 
@@ -63,12 +65,13 @@ https://github.com/SunkwiBOT/home-assistant-apps
 
 ## ควรใช้แอปไหน?
 
-| Twitch Miner หรือ Kick Miner ทำงานที่ไหน… | ติดตั้ง |
+| คุณต้องการ… | ติดตั้ง |
 |---|---|
-| บน Home Assistant เอง | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
-| บนเครื่องอื่น (NAS, PC, เซิร์ฟเวอร์) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| Twitch Miner หรือ Kick Miner บน Home Assistant เอง | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
+| Twitch Miner หรือ Kick Miner ที่ทำงานอยู่แล้วบนเครื่องอื่น (NAS, PC, เซิร์ฟเวอร์) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| รหัสและการยืนยัน Steam Guard ของคุณ | <img src="../../steam-guard/icon.png" width="20" height="20" alt=""> **Steam Guard Desktop** |
 
-ทุกแอปจะแสดงแดชบอร์ดเต็มรูปแบบของ Twitch Miner หรือ Kick Miner ภายใน Home Assistant จากแถบด้านข้าง
+ทุกแอปจะแสดงหน้าตาเต็มรูปแบบของตัวเองภายใน Home Assistant จากแถบด้านข้าง
 แบบเรียลไทม์ และจากทุกที่ที่ Home Assistant เองเข้าถึงได้
 
 ## แอป
@@ -97,8 +100,15 @@ https://github.com/SunkwiBOT/home-assistant-apps
 
 [เอกสาร](../../kick-miner-proxy/DOCS.md) · [Changelog](../../kick-miner-proxy/CHANGELOG.md)
 
+### <img src="../../steam-guard/icon.png" width="32" height="32" alt=""> [Steam Guard Desktop](../../steam-guard/)
+
+รหัส Steam Guard การแลกเปลี่ยน และการยืนยันของตลาด สำหรับทุกบัญชีของคุณ ภายใน Home Assistant
+
+[เอกสาร](../../steam-guard/DOCS.md) · [Changelog](../../steam-guard/CHANGELOG.md)
+
 ## การสนับสนุน
 
 รายงานปัญหาในที่เก็บโค้ดของแอปเอง:
 [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner/issues) ·
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues).
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues) ·
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop/issues).

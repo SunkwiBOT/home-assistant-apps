@@ -43,10 +43,12 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/twitch-miner/main/docs/media/en/home-assistant.avif" alt="Twitch Miner: sivupalkin kohta Home Assistantissa, sitten sen hallintapaneeli">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/kick-miner/main/docs/media/en/home-assistant.avif" alt="Kick Miner: sivupalkin kohta Home Assistantissa, sitten sen hallintapaneeli">
+  <img src="https://raw.githubusercontent.com/SunkwiBOT/steam-guard-desktop/main/docs/media/en/home-assistant.avif" alt="Steam Guard Desktop: holvi avataan Home Assistantin sivupalkissa, sitten samat koodit puhelimessa">
 </p>
 
-Home Assistant -sovelluksia [Twitch Minerille](https://github.com/SunkwiBOT/twitch-miner) ja
-[Kick Minerille](https://github.com/SunkwiBOT/kick-miner).
+Home Assistant -sovelluksia: [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner),
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner) ja
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop).
 
 ## Lisää tietovarasto
 
@@ -63,13 +65,14 @@ Alla olevat sovellukset ilmestyvät kaupassa tämän tietovaraston nimellä.
 
 ## Kumpi sovellus?
 
-| Twitch Miner tai Kick Miner pyörii… | Asenna |
+| Haluat… | Asenna |
 |---|---|
-| itse Home Assistantissa | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
-| toisella laitteella (NAS, PC, palvelin) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| Twitch Minerin tai Kick Minerin, itse Home Assistantissa | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
+| Twitch Minerin tai Kick Minerin, joka on jo toisella laitteella (NAS, PC, palvelin) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| Steam Guard -koodisi ja vahvistuksesi | <img src="../../steam-guard/icon.png" width="20" height="20" alt=""> **Steam Guard Desktop** |
 
-Jokainen sovellus näyttää Twitch Minerin tai Kick Minerin koko hallintapaneelin Home Assistantin sisällä,
-sivupalkista, livenä, ja mistä tahansa missä Home Assistant itse on tavoitettavissa.
+Jokainen sovellus näyttää koko käyttöliittymänsä Home Assistantin sisällä, sivupalkista, livenä, ja
+mistä tahansa missä Home Assistant itse on tavoitettavissa.
 
 ## Sovellukset
 
@@ -97,8 +100,15 @@ Näyttää [Kick Miner -sovelluksen](https://github.com/SunkwiBOT/kick-miner), j
 
 [Dokumentaatio](../../kick-miner-proxy/DOCS.md) · [Changelog](../../kick-miner-proxy/CHANGELOG.md)
 
+### <img src="../../steam-guard/icon.png" width="32" height="32" alt=""> [Steam Guard Desktop](../../steam-guard/)
+
+Steam Guard -koodisi, vaihtosi ja kauppapaikan vahvistukset, kaikille tileillesi, Home Assistantissa.
+
+[Dokumentaatio](../../steam-guard/DOCS.md) · [Changelog](../../steam-guard/CHANGELOG.md)
+
 ## Tuki
 
 Ilmoita ongelmasta sovelluksen omassa tietovarastossa:
 [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner/issues) ·
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues).
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues) ·
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop/issues).

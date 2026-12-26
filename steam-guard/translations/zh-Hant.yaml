@@ -1,0 +1,15 @@
+configuration:
+  SGD_PASSWORD:
+    name: "伺服器密碼"
+    description: >-
+      必填，至少 12 個字元。用於開啟應用程式的頁面。它不是保險庫密碼：保險庫密碼在應用程式內設定，用來加密你的驗證器。請使用兩個不同的密碼。開啟「ingress 略過密碼」後，只有可選的網頁介面連接埠仍會詢問它。
+  SGD_INGRESS_TRUST:
+    name: "ingress 略過密碼"
+    description: >-
+      開啟：透過 Home Assistant 的 ingress（側邊欄項目，或「開啟網頁介面」）開啟的頁面不詢問伺服器密碼，因為你已登入 Home Assistant。保險庫密碼仍會詢問。預設關閉。此選項對可選的網頁介面連接埠永遠不生效。
+  SGD_ALLOWED_HOSTS:
+    name: "額外的主機名稱"
+    description: >-
+      以逗號分隔的主機名稱，瀏覽器也可以透過它們存取網頁介面連接埠，這是在 IP 位址與以 .local、.home.arpa 或 .internal 結尾的名稱（一律允許）之外的補充。僅在該連接埠開啟時才需要，用於類似 homeassistant.fritz.box 的名稱。
+network:
+  8080/tcp: "網頁介面（使用 ingress 時不需要）"

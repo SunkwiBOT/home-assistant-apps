@@ -1,0 +1,26 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Kata sandi server"
+    description: >-
+      Wajib, 12 karakter atau lebih. Membuka halaman aplikasi. Ini bukan kata
+      sandi brankas, yang Anda pilih di aplikasi itu sendiri dan yang
+      mengenkripsi autentikator Anda: gunakan dua yang berbeda. Dengan "Lewati
+      kata sandi untuk ingress" aktif, hanya port antarmuka web opsional yang
+      masih memintanya.
+  SGD_INGRESS_TRUST:
+    name: "Lewati kata sandi untuk ingress"
+    description: >-
+      Aktif: halaman yang dibuka lewat ingress Home Assistant (entri di bilah
+      sisi, atau "Buka Web UI") tidak meminta kata sandi server, karena Anda
+      sudah masuk ke Home Assistant. Kata sandi brankas tetap diminta.
+      Nonaktif secara bawaan. Tidak pernah berlaku untuk port antarmuka web
+      opsional.
+  SGD_ALLOWED_HOSTS:
+    name: "Nama host tambahan"
+    description: >-
+      Nama host dipisahkan koma yang juga boleh dijangkau peramban di port
+      antarmuka web, selain alamat IP dan nama yang berakhiran .local,
+      .home.arpa atau .internal (selalu diizinkan). Hanya diperlukan saat port
+      itu diaktifkan, untuk nama seperti homeassistant.fritz.box.
+network:
+  8080/tcp: "Antarmuka web (tidak diperlukan dengan ingress)"

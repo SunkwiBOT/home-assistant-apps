@@ -1,0 +1,20 @@
+configuration:
+  SGD_PASSWORD:
+    name: "서버 비밀번호"
+    description: >-
+      필수, 12자 이상. 앱의 페이지를 여는 비밀번호예요. 앱 안에서 정하고 인증기를 암호화하는 보관함 비밀번호와는 달라요: 서로
+      다른 두 개를 쓰세요. "ingress에서 비밀번호 건너뛰기"를 켜면 선택적 웹 인터페이스 포트에서만 물어봐요.
+  SGD_INGRESS_TRUST:
+    name: "ingress에서 비밀번호 건너뛰기"
+    description: >-
+      켬: Home Assistant의 ingress(사이드바 항목, 또는 "웹 UI 열기")로 연 페이지는 이미 Home
+      Assistant에 로그인했으므로 서버 비밀번호를 묻지 않아요. 보관함 비밀번호는 계속 물어봐요. 기본값은 꺼짐이에요. 선택적 웹
+      인터페이스 포트에는 전혀 적용되지 않아요.
+  SGD_ALLOWED_HOSTS:
+    name: "추가 호스트 이름"
+    description: >-
+      쉼표로 구분된 호스트 이름으로, 브라우저가 IP 주소와 .local, .home.arpa, .internal로 끝나는 이름(항상
+      허용됨)에 더해 웹 인터페이스 포트에도 접속할 수 있어요. 이 포트를 켰을 때만 필요하며,
+      homeassistant.fritz.box 같은 이름에 써요.
+network:
+  8080/tcp: "웹 인터페이스(ingress에서는 필요 없음)"

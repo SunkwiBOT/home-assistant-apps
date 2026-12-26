@@ -1,0 +1,27 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Server-Passwort"
+    description: >-
+      Erforderlich, mindestens 12 Zeichen. Öffnet die Seite der App. Es ist
+      nicht das Tresor-Passwort, das Sie in der App selbst festlegen und das
+      Ihre Authentifikatoren verschlüsselt: verwenden Sie zwei verschiedene.
+      Mit aktiviertem „Passwort für Ingress überspringen“ fragt nur noch der
+      optionale Webinterface-Port danach.
+  SGD_INGRESS_TRUST:
+    name: "Passwort für Ingress überspringen"
+    description: >-
+      Aktiviert: Die über Home Assistants Ingress geöffnete Seite (Eintrag in
+      der Seitenleiste oder „Web-UI öffnen“) fragt nicht nach dem
+      Server-Passwort, da Sie bereits bei Home Assistant angemeldet sind. Das
+      Tresor-Passwort wird weiterhin abgefragt. Standardmäßig deaktiviert.
+      Gilt nie für den optionalen Webinterface-Port.
+  SGD_ALLOWED_HOSTS:
+    name: "Zusätzliche Hostnamen"
+    description: >-
+      Durch Kommas getrennte Hostnamen, über die ein Browser den
+      Webinterface-Port ebenfalls erreichen darf, zusätzlich zu IP-Adressen
+      und Namen, die auf .local, .home.arpa oder .internal enden (immer
+      erlaubt). Nur nötig, wenn dieser Port aktiviert ist, für einen Namen wie
+      homeassistant.fritz.box.
+network:
+  8080/tcp: "Webinterface (bei Ingress nicht nötig)"

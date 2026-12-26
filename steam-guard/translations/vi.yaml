@@ -1,0 +1,25 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Mật khẩu máy chủ"
+    description: >-
+      Bắt buộc, từ 12 ký tự trở lên. Dùng để mở trang của ứng dụng. Đây không
+      phải mật khẩu kho, là mật khẩu bạn chọn trong chính ứng dụng và dùng để
+      mã hóa các trình xác thực: hãy dùng hai mật khẩu khác nhau. Khi bật "Bỏ
+      qua mật khẩu cho ingress", chỉ cổng giao diện web tùy chọn còn hỏi mật
+      khẩu này.
+  SGD_INGRESS_TRUST:
+    name: "Bỏ qua mật khẩu cho ingress"
+    description: >-
+      Bật: trang được mở qua ingress của Home Assistant (mục trong thanh bên,
+      hoặc "Mở giao diện web") không hỏi mật khẩu máy chủ, vì bạn đã đăng nhập
+      Home Assistant. Mật khẩu kho vẫn được hỏi. Tắt theo mặc định. Không bao
+      giờ áp dụng cho cổng giao diện web tùy chọn.
+  SGD_ALLOWED_HOSTS:
+    name: "Tên máy chủ bổ sung"
+    description: >-
+      Tên máy chủ cách nhau bằng dấu phẩy mà trình duyệt cũng có thể dùng để
+      truy cập cổng giao diện web, ngoài địa chỉ IP và tên kết thúc bằng
+      .local, .home.arpa hoặc .internal (luôn được phép). Chỉ cần khi bật cổng
+      đó, cho một tên như homeassistant.fritz.box.
+network:
+  8080/tcp: "Giao diện web (không cần khi dùng ingress)"

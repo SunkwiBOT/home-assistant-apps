@@ -1,0 +1,27 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Palavra-passe do servidor"
+    description: >-
+      Obrigatória, 12 carateres ou mais. Abre a página da app. Não é a
+      palavra-passe do cofre, que escolhe na própria app e que encripta os
+      seus autenticadores: use duas diferentes. Com "Ignorar palavra-passe
+      para o ingress" ativado, só a porta opcional da interface web continua a
+      pedi-la.
+  SGD_INGRESS_TRUST:
+    name: "Ignorar palavra-passe para o ingress"
+    description: >-
+      Ativado: a página aberta pelo ingress do Home Assistant (a entrada na
+      barra lateral, ou "Abrir interface web") não pede a palavra-passe do
+      servidor, porque já tem sessão iniciada no Home Assistant. A
+      palavra-passe do cofre continua a ser pedida. Desativado por
+      predefinição. Nunca se aplica à porta opcional da interface web.
+  SGD_ALLOWED_HOSTS:
+    name: "Nomes de anfitrião adicionais"
+    description: >-
+      Nomes de anfitrião separados por vírgulas através dos quais um navegador
+      também pode aceder à porta da interface web, além de endereços IP e
+      nomes terminados em .local, .home.arpa ou .internal (sempre permitidos).
+      Necessário apenas com essa porta ativada, para um nome como
+      homeassistant.fritz.box.
+network:
+  8080/tcp: "Interface web (desnecessária com ingress)"

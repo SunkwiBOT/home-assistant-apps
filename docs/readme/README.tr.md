@@ -43,10 +43,12 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/twitch-miner/main/docs/media/en/home-assistant.avif" alt="Twitch Miner: Home Assistant'taki kenar çubuğu girişi, ardından paneli">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/kick-miner/main/docs/media/en/home-assistant.avif" alt="Kick Miner: Home Assistant'taki kenar çubuğu girişi, ardından paneli">
+  <img src="https://raw.githubusercontent.com/SunkwiBOT/steam-guard-desktop/main/docs/media/en/home-assistant.avif" alt="Steam Guard Desktop: home Assistant’ın kenar çubuğunda kilidi açılan kasa, ardından aynı kodlar bir telefonda">
 </p>
 
-[Twitch Miner](https://github.com/SunkwiBOT/twitch-miner) ve
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner) için Home Assistant uygulamaları.
+[Twitch Miner](https://github.com/SunkwiBOT/twitch-miner),
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner) ve
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop) için Home Assistant uygulamaları.
 
 ## Depoyu ekle
 
@@ -63,13 +65,14 @@ Aşağıdaki uygulamalar, bu deponun adı altında mağazada görünür.
 
 ## Hangi uygulama?
 
-| Twitch Miner veya Kick Miner nerede çalışıyor… | Kur |
+| İstediğiniz… | Kur |
 |---|---|
-| Home Assistant'ın kendisinde | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
-| başka bir makinede (NAS, PC, sunucu) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| Home Assistant'ın kendisinde Twitch Miner veya Kick Miner | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
+| zaten başka bir makinede (NAS, PC, sunucu) çalışan Twitch Miner veya Kick Miner | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| Steam Guard kodlarınız ve onaylarınız | <img src="../../steam-guard/icon.png" width="20" height="20" alt=""> **Steam Guard Desktop** |
 
-Her uygulama, Twitch Miner veya Kick Miner'ın tam panelini Home Assistant içinde, kenar çubuğundan,
-canlı olarak ve Home Assistant'ın kendisinin ulaşılabildiği her yerden gösterir.
+Her uygulama, tam arayüzünü Home Assistant içinde, kenar çubuğundan, canlı olarak ve Home
+Assistant'ın kendisinin ulaşılabildiği her yerden gösterir.
 
 ## Uygulamalar
 
@@ -97,8 +100,15 @@ Zaten başka bir makinede (NAS, PC, sunucu) çalışan bir [Kick Miner](https://
 
 [Dokümantasyon](../../kick-miner-proxy/DOCS.md) · [Changelog](../../kick-miner-proxy/CHANGELOG.md)
 
+### <img src="../../steam-guard/icon.png" width="32" height="32" alt=""> [Steam Guard Desktop](../../steam-guard/)
+
+Tüm hesaplarınız için Steam Guard kodlarınız, takaslarınız ve pazar onaylarınız, Home Assistant içinde.
+
+[Dokümantasyon](../../steam-guard/DOCS.md) · [Changelog](../../steam-guard/CHANGELOG.md)
+
 ## Destek
 
 Uygulamanın kendi deposunda bir sorun bildirin:
 [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner/issues) ·
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues).
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues) ·
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop/issues).

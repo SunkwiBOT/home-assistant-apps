@@ -43,10 +43,12 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/twitch-miner/main/docs/media/en/home-assistant.avif" alt="Twitch Miner: Home Assistant のサイドバー項目、続いてそのダッシュボード">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/kick-miner/main/docs/media/en/home-assistant.avif" alt="Kick Miner: Home Assistant のサイドバー項目、続いてそのダッシュボード">
+  <img src="https://raw.githubusercontent.com/SunkwiBOT/steam-guard-desktop/main/docs/media/en/home-assistant.avif" alt="Steam Guard Desktop：home Assistant のサイドバーで保管庫のロックを解除し、同じコードをスマートフォンに表示する様子">
 </p>
 
-[Twitch Miner](https://github.com/SunkwiBOT/twitch-miner) と
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner) 向けの Home Assistant アプリです。
+[Twitch Miner](https://github.com/SunkwiBOT/twitch-miner)、
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner)、
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop) 向けの Home Assistant アプリです。
 
 ## リポジトリを追加
 
@@ -63,13 +65,14 @@ https://github.com/SunkwiBOT/home-assistant-apps
 
 ## どのアプリを選ぶ？
 
-| Twitch Miner または Kick Miner の実行場所… | インストール |
+| 使いたいもの… | インストール |
 |---|---|
-| Home Assistant 自体 | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
-| 別のマシン（NAS、PC、サーバー） | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| Home Assistant 自体で動かす Twitch Miner または Kick Miner | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
+| すでに別のマシン（NAS、PC、サーバー）で動いている Twitch Miner または Kick Miner | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| Steam Guard のコードと確認 | <img src="../../steam-guard/icon.png" width="20" height="20" alt=""> **Steam Guard Desktop** |
 
 どのアプリも、サイドバーから、ライブで、Home Assistant 自体に届くあらゆる場所から、
-Twitch Miner または Kick Miner の完全なダッシュボードを Home Assistant の中に表示します。
+完全な画面を Home Assistant の中に表示します。
 
 ## アプリ
 
@@ -97,8 +100,15 @@ Kick の Drops、チャンネルポイント、レベル XP を、好きなだ�
 
 [ドキュメント](../../kick-miner-proxy/DOCS.md) · [Changelog](../../kick-miner-proxy/CHANGELOG.md)
 
+### <img src="../../steam-guard/icon.png" width="32" height="32" alt=""> [Steam Guard Desktop](../../steam-guard/)
+
+すべてのアカウントの Steam Guard コード、トレードとマーケットの確認を、Home Assistant の中で。
+
+[ドキュメント](../../steam-guard/DOCS.md) · [Changelog](../../steam-guard/CHANGELOG.md)
+
 ## サポート
 
 アプリ自身のリポジトリで問題を報告してください:
 [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner/issues) ·
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues).
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues) ·
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop/issues).

@@ -43,10 +43,12 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/twitch-miner/main/docs/media/en/home-assistant.avif" alt="Twitch Miner：Home Assistant 中的側邊欄項目，然後是它的儀表板">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/kick-miner/main/docs/media/en/home-assistant.avif" alt="Kick Miner：Home Assistant 中的側邊欄項目，然後是它的儀表板">
+  <img src="https://raw.githubusercontent.com/SunkwiBOT/steam-guard-desktop/main/docs/media/en/home-assistant.avif" alt="Steam Guard Desktop：在 Home Assistant 側邊欄中解鎖保險庫，然後在手機上顯示相同的代碼">
 </p>
 
-面向 [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner) 和
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner) 的 Home Assistant 應用程式。
+面向 [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner)、
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner) 和
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop) 的 Home Assistant 應用程式。
 
 ## 加入儲存庫
 
@@ -63,13 +65,14 @@ https://github.com/SunkwiBOT/home-assistant-apps
 
 ## 選哪個應用程式？
 
-| Twitch Miner 或 Kick Miner 執行在… | 安裝 |
+| 你想要… | 安裝 |
 |---|---|
-| Home Assistant 本身 | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
-| 另一台裝置上（NAS、電腦、伺服器） | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| 在 Home Assistant 本身上執行的 Twitch Miner 或 Kick Miner | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
+| 已在另一台裝置上（NAS、電腦、伺服器）執行的 Twitch Miner 或 Kick Miner | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| 你的 Steam Guard 代碼和確認 | <img src="../../steam-guard/icon.png" width="20" height="20" alt=""> **Steam Guard Desktop** |
 
 每個應用程式都會在 Home Assistant 內，從側邊欄、即時地、以及 Home Assistant
-本身能到達的任何地方，顯示 Twitch Miner 或 Kick Miner 的完整儀表板。
+本身能到達的任何地方，顯示自己的完整介面。
 
 ## 應用程式
 
@@ -97,8 +100,15 @@ https://github.com/SunkwiBOT/home-assistant-apps
 
 [文件](../../kick-miner-proxy/DOCS.md) · [Changelog](../../kick-miner-proxy/CHANGELOG.md)
 
+### <img src="../../steam-guard/icon.png" width="32" height="32" alt=""> [Steam Guard Desktop](../../steam-guard/)
+
+在 Home Assistant 中查看所有帳號的 Steam Guard 代碼，處理交易和市集確認。
+
+[文件](../../steam-guard/DOCS.md) · [Changelog](../../steam-guard/CHANGELOG.md)
+
 ## 支援
 
 在應用程式自己的儲存庫中回報問題：
 [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner/issues) ·
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues).
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues) ·
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop/issues).

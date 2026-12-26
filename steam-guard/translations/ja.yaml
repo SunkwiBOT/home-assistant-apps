@@ -1,0 +1,15 @@
+configuration:
+  SGD_PASSWORD:
+    name: "サーバーのパスワード"
+    description: >-
+      必須、12 文字以上。アプリのページを開くためのものです。アプリの中で決める、認証器を暗号化する保管庫のパスワードとは別です。異なる 2 つを使ってください。「ingress ではパスワードを省略」をオンにすると、任意の Web インターフェースのポートだけがこれを尋ねます。
+  SGD_INGRESS_TRUST:
+    name: "ingress ではパスワードを省略"
+    description: >-
+      オン：Home Assistant の ingress（サイドバーの項目、または「Web UI を開く」）から開いたページは、すでに Home Assistant にサインインしているため、サーバーのパスワードを尋ねません。保管庫のパスワードは引き続き尋ねます。既定ではオフです。任意の Web インターフェースのポートには決して適用されません。
+  SGD_ALLOWED_HOSTS:
+    name: "追加のホスト名"
+    description: >-
+      カンマ区切りのホスト名で、ブラウザが Web インターフェースのポートにもアクセスできるようになります。IP アドレスや .local、.home.arpa、 .internal で終わる名前（常に許可）に加えて使えます。このポートをオンにした場合のみ必要で、homeassistant.fritz.box のような名前に使います。
+network:
+  8080/tcp: "Web インターフェース（ingress では不要）"

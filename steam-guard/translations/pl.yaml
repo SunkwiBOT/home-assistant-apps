@@ -1,0 +1,26 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Hasło serwera"
+    description: >-
+      Wymagane, 12 znaków lub więcej. Otwiera stronę aplikacji. To nie jest
+      hasło sejfu, które wybierasz w samej aplikacji i które szyfruje Twoje
+      uwierzytelniacze: użyj dwóch różnych. Przy włączonym „Pomiń hasło dla
+      ingress” pyta o nie już tylko opcjonalny port interfejsu internetowego.
+  SGD_INGRESS_TRUST:
+    name: "Pomiń hasło dla ingress"
+    description: >-
+      Włączone: strona otwarta przez ingress Home Assistant (wpis na pasku
+      bocznym lub „Otwórz interfejs WWW”) nie pyta o hasło serwera, bo jesteś
+      już zalogowany do Home Assistant. Hasło sejfu jest nadal wymagane.
+      Domyślnie wyłączone. Nigdy nie dotyczy opcjonalnego portu interfejsu
+      internetowego.
+  SGD_ALLOWED_HOSTS:
+    name: "Dodatkowe nazwy hostów"
+    description: >-
+      Nazwy hostów oddzielone przecinkami, pod którymi przeglądarka może
+      również uzyskać dostęp do portu interfejsu internetowego, oprócz adresów
+      IP i nazw kończących się na .local, .home.arpa lub .internal (zawsze
+      dozwolone). Potrzebne tylko przy włączonym tym porcie, dla nazwy takiej
+      jak homeassistant.fritz.box.
+network:
+  8080/tcp: "Interfejs WWW (niepotrzebny przy ingress)"

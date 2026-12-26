@@ -1,0 +1,24 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Server password"
+    description: >-
+      Required, 12 characters or more. Opens the app's page. It is not the
+      vault password, which you choose in the app itself and which encrypts
+      your authenticators: use two different ones. With "Skip password for
+      ingress" on, only the optional web interface port still asks for it.
+  SGD_INGRESS_TRUST:
+    name: "Skip password for ingress"
+    description: >-
+      On: the page opened through Home Assistant's ingress (the sidebar entry,
+      or "Open Web UI") does not ask for the server password, since you are
+      already signed in to Home Assistant. The vault password is still asked.
+      Off by default. This never applies to the optional web interface port.
+  SGD_ALLOWED_HOSTS:
+    name: "Extra host names"
+    description: >-
+      Comma-separated host names a browser may also reach the web interface
+      port at, on top of IP addresses and names ending in .local, .home.arpa
+      or .internal (always allowed). Needed only with that port turned on, for
+      a name such as homeassistant.fritz.box.
+network:
+  8080/tcp: "Web interface (not needed with ingress)"

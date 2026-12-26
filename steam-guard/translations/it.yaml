@@ -1,0 +1,28 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Password del server"
+    description: >-
+      Obbligatoria, 12 caratteri o più. Apre la pagina dell'applicazione. Non
+      è la password della cassaforte, che scegli nell'applicazione stessa e
+      che cifra i tuoi autenticatori: usane due diverse. Con "Salta la
+      password per l'ingress" attivo, la chiede ancora solo la porta opzionale
+      dell'interfaccia web.
+  SGD_INGRESS_TRUST:
+    name: "Salta la password per l'ingress"
+    description: >-
+      Attivo: la pagina aperta tramite l'ingress di Home Assistant (la voce
+      nella barra laterale, o "Apri interfaccia web") non chiede la password
+      del server, perché hai già effettuato l'accesso a Home Assistant. La
+      password della cassaforte viene comunque richiesta. Disattivo per
+      impostazione predefinita. Non si applica mai alla porta opzionale
+      dell'interfaccia web.
+  SGD_ALLOWED_HOSTS:
+    name: "Nomi host aggiuntivi"
+    description: >-
+      Nomi host separati da virgole a cui un browser può anche raggiungere la
+      porta dell'interfaccia web, oltre agli indirizzi IP e ai nomi che
+      terminano in .local, .home.arpa o .internal (sempre consentiti).
+      Necessario solo con quella porta attiva, per un nome come
+      homeassistant.fritz.box.
+network:
+  8080/tcp: "Interfaccia web (non necessaria con ingress)"

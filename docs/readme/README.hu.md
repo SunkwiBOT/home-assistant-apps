@@ -43,10 +43,12 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/twitch-miner/main/docs/media/en/home-assistant.avif" alt="Twitch Miner: az oldalsáv-bejegyzés a Home Assistantban, majd az irányítópultja">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/kick-miner/main/docs/media/en/home-assistant.avif" alt="Kick Miner: az oldalsáv-bejegyzés a Home Assistantban, majd az irányítópultja">
+  <img src="https://raw.githubusercontent.com/SunkwiBOT/steam-guard-desktop/main/docs/media/en/home-assistant.avif" alt="Steam Guard Desktop: a széf feloldása a Home Assistant oldalsávjában, majd ugyanazok a kódok egy telefonon">
 </p>
 
-Home Assistant alkalmazások a [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner) és a
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner) számára.
+Home Assistant alkalmazások a [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner), a
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner) és a
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop) számára.
 
 ## Tároló hozzáadása
 
@@ -63,13 +65,14 @@ Az alábbi alkalmazások ezután megjelennek a boltban, e tároló neve alatt.
 
 ## Melyik alkalmazás?
 
-| A Twitch Miner vagy a Kick Miner itt fut… | Telepítés |
+| Ezt szeretnéd… | Telepítés |
 |---|---|
-| magán a Home Assistanton | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
-| másik gépen (NAS, PC, szerver) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| Twitch Miner vagy Kick Miner, magán a Home Assistanton | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
+| Twitch Miner vagy Kick Miner, már egy másik gépen (NAS, PC, szerver) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| a Steam Guard-kódjaid és megerősítéseid | <img src="../../steam-guard/icon.png" width="20" height="20" alt=""> **Steam Guard Desktop** |
 
-Minden alkalmazás megjeleníti a Twitch Miner vagy a Kick Miner teljes irányítópultját a Home Assistanton
-belül, az oldalsávból, élőben, és bárhonnan, ahonnan maga a Home Assistant elérhető.
+Minden alkalmazás a teljes felületét megjeleníti a Home Assistanton belül, az oldalsávból, élőben,
+és bárhonnan, ahonnan maga a Home Assistant elérhető.
 
 ## Alkalmazások
 
@@ -97,8 +100,15 @@ Megjelenít egy [Kick Miner](https://github.com/SunkwiBOT/kick-miner) alkalmazá
 
 [Dokumentáció](../../kick-miner-proxy/DOCS.md) · [Changelog](../../kick-miner-proxy/CHANGELOG.md)
 
+### <img src="../../steam-guard/icon.png" width="32" height="32" alt=""> [Steam Guard Desktop](../../steam-guard/)
+
+A Steam Guard-kódjaid, cseréid és piaci megerősítéseid, minden fiókodhoz, a Home Assistantban.
+
+[Dokumentáció](../../steam-guard/DOCS.md) · [Changelog](../../steam-guard/CHANGELOG.md)
+
 ## Támogatás
 
 Jelentsd a problémát az alkalmazás saját tárolójában:
 [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner/issues) ·
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues).
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues) ·
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop/issues).

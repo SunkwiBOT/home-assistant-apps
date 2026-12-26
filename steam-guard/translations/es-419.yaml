@@ -1,0 +1,27 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Contraseña del servidor"
+    description: >-
+      Obligatoria, 12 caracteres o más. Abre la página de la aplicación. No es
+      la contraseña de la bóveda, que eliges en la propia aplicación y que
+      cifra tus autenticadores: usa dos distintas. Con "Omitir contraseña para
+      ingress" activado, solo la sigue pidiendo el puerto opcional de la
+      interfaz web.
+  SGD_INGRESS_TRUST:
+    name: "Omitir contraseña para ingress"
+    description: >-
+      Activado: la página abierta por el ingress de Home Assistant (la entrada
+      de la barra lateral, o "Abrir interfaz web") no pide la contraseña del
+      servidor, porque ya iniciaste sesión en Home Assistant. La contraseña de
+      la bóveda se sigue pidiendo. Desactivado de forma predeterminada. Nunca
+      aplica al puerto opcional de la interfaz web.
+  SGD_ALLOWED_HOSTS:
+    name: "Nombres de host adicionales"
+    description: >-
+      Nombres de host separados por comas por los que un navegador también
+      puede llegar al puerto de la interfaz web, además de direcciones IP y
+      nombres que terminan en .local, .home.arpa o .internal (siempre
+      permitidos). Necesario solo con ese puerto activado, para un nombre como
+      homeassistant.fritz.box.
+network:
+  8080/tcp: "Interfaz web (no necesaria con ingress)"

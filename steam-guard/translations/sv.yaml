@@ -1,0 +1,25 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Serverlösenord"
+    description: >-
+      Obligatoriskt, 12 tecken eller fler. Öppnar appens sida. Det är inte
+      valvlösenordet, som du väljer i själva appen och som krypterar dina
+      autentiserare: använd två olika. Med "Hoppa över lösenord för ingress"
+      på frågar bara den valfria webbgränssnittsporten efter det.
+  SGD_INGRESS_TRUST:
+    name: "Hoppa över lösenord för ingress"
+    description: >-
+      På: sidan som öppnas via Home Assistants ingress (posten i sidopanelen,
+      eller "Öppna webbgränssnitt") frågar inte efter serverlösenordet,
+      eftersom du redan är inloggad i Home Assistant. Valvlösenordet
+      efterfrågas fortfarande. Av som standard. Gäller aldrig den valfria
+      webbgränssnittsporten.
+  SGD_ALLOWED_HOSTS:
+    name: "Extra värdnamn"
+    description: >-
+      Kommaseparerade värdnamn som en webbläsare också får nå
+      webbgränssnittsporten på, utöver IP-adresser och namn som slutar på
+      .local, .home.arpa eller .internal (alltid tillåtna). Behövs bara med
+      den porten på, för ett namn som homeassistant.fritz.box.
+network:
+  8080/tcp: "Webbgränssnitt (behövs inte med ingress)"

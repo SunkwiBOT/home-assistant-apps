@@ -1,0 +1,26 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Mot de passe du serveur"
+    description: >-
+      Obligatoire, 12 caractères ou plus. Ouvre la page de l'application. Ce
+      n'est pas le mot de passe du coffre, que vous choisissez dans
+      l'application et qui chiffre vos authentificateurs : prenez-en deux
+      différents. Avec « Pas de mot de passe via l'ingress » activé, seul le
+      port d'interface web facultatif le demande encore.
+  SGD_INGRESS_TRUST:
+    name: "Pas de mot de passe via l'ingress"
+    description: >-
+      Activé : la page ouverte par l'ingress de Home Assistant (l'entrée de la
+      barre latérale, ou « Ouvrir l'interface web ») ne demande pas le mot de
+      passe du serveur, puisque vous êtes déjà connecté à Home Assistant. Le
+      mot de passe du coffre reste demandé. Désactivé par défaut. Ne
+      s'applique jamais au port d'interface web facultatif.
+  SGD_ALLOWED_HOSTS:
+    name: "Noms d'hôte supplémentaires"
+    description: >-
+      Noms d'hôte séparés par des virgules qui peuvent aussi joindre le port
+      d'interface web, en plus des adresses IP et des noms finissant par
+      .local, .home.arpa ou .internal (toujours autorisés). Utile seulement
+      avec ce port activé, pour un nom comme homeassistant.fritz.box.
+network:
+  8080/tcp: "Interface web (inutile avec l'ingress)"

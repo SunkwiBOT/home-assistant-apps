@@ -1,0 +1,15 @@
+configuration:
+  SGD_PASSWORD:
+    name: "服务器密码"
+    description: >-
+      必填，至少 12 个字符。用于打开应用的页面。它不是保险库密码：保险库密码在应用内设置，用来加密你的令牌。请使用两个不同的密码。开启“ingress 跳过密码”后，只有可选的网页界面端口仍会询问它。
+  SGD_INGRESS_TRUST:
+    name: "ingress 跳过密码"
+    description: >-
+      开启：通过 Home Assistant 的 ingress（侧边栏条目，或“打开网页界面”）打开的页面不询问服务器密码，因为你已登录 Home Assistant。保险库密码仍会询问。默认关闭。此选项对可选的网页界面端口永远不生效。
+  SGD_ALLOWED_HOSTS:
+    name: "额外的主机名"
+    description: >-
+      以逗号分隔的主机名，浏览器也可以通过它们访问网页界面端口，这是在 IP 地址和以 .local、.home.arpa 或 .internal 结尾的名称（始终允许）之外的补充。仅在该端口开启时才需要，用于类似 homeassistant.fritz.box 的名称。
+network:
+  8080/tcp: "网页界面（使用 ingress 时不需要）"

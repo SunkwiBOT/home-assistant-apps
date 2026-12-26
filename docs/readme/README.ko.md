@@ -43,10 +43,12 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/twitch-miner/main/docs/media/en/home-assistant.avif" alt="Twitch Miner: Home Assistant의 사이드바 항목, 그리고 그 대시보드">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/kick-miner/main/docs/media/en/home-assistant.avif" alt="Kick Miner: Home Assistant의 사이드바 항목, 그리고 그 대시보드">
+  <img src="https://raw.githubusercontent.com/SunkwiBOT/steam-guard-desktop/main/docs/media/en/home-assistant.avif" alt="Steam Guard Desktop: home Assistant 사이드바에서 보관함 잠금을 해제한 뒤 같은 코드를 휴대폰에서 보는 모습">
 </p>
 
-[Twitch Miner](https://github.com/SunkwiBOT/twitch-miner)와
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner)를 위한 Home Assistant 앱이에요.
+[Twitch Miner](https://github.com/SunkwiBOT/twitch-miner),
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner),
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop)을 위한 Home Assistant 앱이에요.
 
 ## 저장소 추가
 
@@ -63,13 +65,14 @@ https://github.com/SunkwiBOT/home-assistant-apps
 
 ## 어떤 앱?
 
-| Twitch Miner 또는 Kick Miner가 실행되는 곳… | 설치 |
+| 원하는 것… | 설치 |
 |---|---|
-| Home Assistant 자체 | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
-| 다른 기기(NAS, PC, 서버) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| Home Assistant 자체에서 실행하는 Twitch Miner 또는 Kick Miner | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
+| 이미 다른 기기(NAS, PC, 서버)에서 실행 중인 Twitch Miner 또는 Kick Miner | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| Steam Guard 코드와 확인 | <img src="../../steam-guard/icon.png" width="20" height="20" alt=""> **Steam Guard Desktop** |
 
 모든 앱은 사이드바에서, 실시간으로, Home Assistant 자체가 닿는 어디서든
-Home Assistant 안에서 Twitch Miner 또는 Kick Miner의 전체 대시보드를 보여줘요.
+Home Assistant 안에서 전체 화면 구성을 보여줘요.
 
 ## 앱
 
@@ -97,8 +100,15 @@ Kick Drops, 채널 포인트, 레벨 XP를 원하는 만큼의 계정으로 브�
 
 [문서](../../kick-miner-proxy/DOCS.md) · [Changelog](../../kick-miner-proxy/CHANGELOG.md)
 
+### <img src="../../steam-guard/icon.png" width="32" height="32" alt=""> [Steam Guard Desktop](../../steam-guard/)
+
+모든 계정의 Steam Guard 코드, 거래와 장터 확인을 Home Assistant 안에서 처리해요.
+
+[문서](../../steam-guard/DOCS.md) · [Changelog](../../steam-guard/CHANGELOG.md)
+
 ## 지원
 
 앱 자체 저장소에 문제를 신고하세요:
 [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner/issues) ·
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues).
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues) ·
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop/issues).

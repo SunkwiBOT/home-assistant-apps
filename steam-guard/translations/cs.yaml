@@ -1,0 +1,25 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Heslo serveru"
+    description: >-
+      Povinné, 12 znaků nebo více. Otevírá stránku aplikace. Není to heslo
+      trezoru, které si volíte v samotné aplikaci a které šifruje vaše
+      autentifikátory: použijte dvě různá. Je-li zapnuto „Přeskočit heslo pro
+      ingress“, žádá o něj už jen volitelný port webového rozhraní.
+  SGD_INGRESS_TRUST:
+    name: "Přeskočit heslo pro ingress"
+    description: >-
+      Zapnuto: stránka otevřená přes ingress Home Assistant (položka v
+      postranním panelu nebo „Otevřít webové rozhraní“) nežádá heslo serveru,
+      protože už jste přihlášeni do Home Assistant. Heslo trezoru se vyžaduje
+      dál. Ve výchozím stavu vypnuto. Nikdy se netýká volitelného portu
+      webového rozhraní.
+  SGD_ALLOWED_HOSTS:
+    name: "Další názvy hostitelů"
+    description: >-
+      Názvy hostitelů oddělené čárkami, na kterých může prohlížeč dosáhnout i
+      na port webového rozhraní, kromě IP adres a názvů končících na .local,
+      .home.arpa nebo .internal (vždy povoleno). Potřeba jen při zapnutém
+      tomto portu, pro název jako homeassistant.fritz.box.
+network:
+  8080/tcp: "Webové rozhraní (s ingressem není potřeba)"

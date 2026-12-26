@@ -1,0 +1,25 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Adgangskode til serveren"
+    description: >-
+      Påkrævet, 12 tegn eller flere. Åbner appens side. Det er ikke
+      adgangskoden til boksen, som du vælger i selve appen, og som krypterer
+      dine autentifikatorer: brug to forskellige. Med "Spring adgangskode over
+      for ingress" slået til beder kun den valgfrie webinterface-port om den.
+  SGD_INGRESS_TRUST:
+    name: "Spring adgangskode over for ingress"
+    description: >-
+      Til: siden, der åbnes via Home Assistants ingress (punktet i sidepanelet
+      eller "Åbn webinterface"), beder ikke om adgangskoden til serveren, da
+      du allerede er logget ind på Home Assistant. Adgangskoden til boksen
+      kræves stadig. Slået fra som standard. Gælder aldrig den valgfrie
+      webinterface-port.
+  SGD_ALLOWED_HOSTS:
+    name: "Ekstra værtsnavne"
+    description: >-
+      Værtsnavne adskilt med kommaer, som en browser også må nå
+      webinterface-porten på, ud over IP-adresser og navne, der ender på
+      .local, .home.arpa eller .internal (altid tilladt). Kun nødvendigt, når
+      den port er slået til, til et navn som homeassistant.fritz.box.
+network:
+  8080/tcp: "Webinterface (ikke nødvendigt med ingress)"

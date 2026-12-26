@@ -43,10 +43,12 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/twitch-miner/main/docs/media/en/home-assistant.avif" alt="Twitch Miner: entri bilah sisi di Home Assistant, lalu dasbornya">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/kick-miner/main/docs/media/en/home-assistant.avif" alt="Kick Miner: entri bilah sisi di Home Assistant, lalu dasbornya">
+  <img src="https://raw.githubusercontent.com/SunkwiBOT/steam-guard-desktop/main/docs/media/en/home-assistant.avif" alt="Steam Guard Desktop: brankas dibuka di bilah samping Home Assistant, lalu kode yang sama di ponsel">
 </p>
 
-Aplikasi Home Assistant untuk [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner) dan
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner).
+Aplikasi Home Assistant untuk [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner),
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner), dan
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop).
 
 ## Tambahkan repositori
 
@@ -63,13 +65,14 @@ Aplikasi di bawah ini kemudian muncul di toko, di bawah nama repositori ini.
 
 ## Aplikasi mana?
 
-| Twitch Miner atau Kick Miner berjalan… | Instal |
+| Anda ingin… | Instal |
 |---|---|
-| di Home Assistant itu sendiri | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
-| di mesin lain (NAS, PC, server) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| Twitch Miner atau Kick Miner, di Home Assistant itu sendiri | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
+| Twitch Miner atau Kick Miner, yang sudah ada di mesin lain (NAS, PC, server) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| kode dan konfirmasi Steam Guard Anda | <img src="../../steam-guard/icon.png" width="20" height="20" alt=""> **Steam Guard Desktop** |
 
-Setiap aplikasi menampilkan dasbor lengkap Twitch Miner atau Kick Miner di dalam Home Assistant, dari
-bilah sisi, secara live, dan dari mana pun Home Assistant sendiri dapat dijangkau.
+Setiap aplikasi menampilkan antarmuka lengkapnya di dalam Home Assistant, dari bilah sisi, secara
+live, dan dari mana pun Home Assistant sendiri dapat dijangkau.
 
 ## Aplikasi
 
@@ -97,8 +100,15 @@ Menampilkan [Kick Miner](https://github.com/SunkwiBOT/kick-miner) yang sudah ber
 
 [Dokumentasi](../../kick-miner-proxy/DOCS.md) · [Changelog](../../kick-miner-proxy/CHANGELOG.md)
 
+### <img src="../../steam-guard/icon.png" width="32" height="32" alt=""> [Steam Guard Desktop](../../steam-guard/)
+
+Kode Steam Guard, pertukaran, dan konfirmasi pasar, untuk semua akun Anda, di dalam Home Assistant.
+
+[Dokumentasi](../../steam-guard/DOCS.md) · [Changelog](../../steam-guard/CHANGELOG.md)
+
 ## Dukungan
 
 Laporkan masalah di repositori aplikasi itu sendiri:
 [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner/issues) ·
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues).
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues) ·
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop/issues).

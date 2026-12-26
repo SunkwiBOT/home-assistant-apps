@@ -1,0 +1,27 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Szerverjelszó"
+    description: >-
+      Kötelező, legalább 12 karakter. Megnyitja az alkalmazás oldalát. Nem
+      azonos a széfjelszóval, amelyet magában az alkalmazásban választasz, és
+      amely a hitelesítőidet titkosítja: használj két különbözőt. Ha a „Jelszó
+      kihagyása ingresshez” be van kapcsolva, már csak az opcionális webes
+      felület portja kéri.
+  SGD_INGRESS_TRUST:
+    name: "Jelszó kihagyása ingresshez"
+    description: >-
+      Bekapcsolva: a Home Assistant ingresszén keresztül megnyitott oldal (az
+      oldalsávon lévő bejegyzés, vagy a „Webes felület megnyitása”) nem kéri a
+      szerverjelszót, mert már be vagy jelentkezve a Home Assistantba. A
+      széfjelszót továbbra is kéri. Alapértelmezés szerint kikapcsolva. Soha
+      nem vonatkozik az opcionális webes felület portjára.
+  SGD_ALLOWED_HOSTS:
+    name: "További gépnevek"
+    description: >-
+      Vesszővel elválasztott gépnevek, amelyeken a böngésző is elérheti a
+      webes felület portját, az IP-címeken és a .local, .home.arpa vagy
+      .internal végű neveken felül (mindig engedélyezett). Csak akkor
+      szükséges, ha ez a port be van kapcsolva, olyan névhez, mint a
+      homeassistant.fritz.box.
+network:
+  8080/tcp: "Webes felület (ingresszel nem szükséges)"

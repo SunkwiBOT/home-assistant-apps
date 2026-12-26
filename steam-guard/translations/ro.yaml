@@ -1,0 +1,27 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Parola serverului"
+    description: >-
+      Obligatorie, 12 caractere sau mai mult. Deschide pagina aplicației. Nu
+      este parola seifului, pe care o alegi chiar în aplicație și care îți
+      criptează autentificatoarele: folosește două diferite. Cu „Omite parola
+      pentru ingress” activat, o mai cere doar portul opțional al interfeței
+      web.
+  SGD_INGRESS_TRUST:
+    name: "Omite parola pentru ingress"
+    description: >-
+      Activat: pagina deschisă prin ingress-ul Home Assistant (intrarea din
+      bara laterală, sau „Deschide interfața web”) nu cere parola serverului,
+      deoarece ești deja autentificat în Home Assistant. Parola seifului este
+      cerută în continuare. Dezactivat implicit. Nu se aplică niciodată
+      portului opțional al interfeței web.
+  SGD_ALLOWED_HOSTS:
+    name: "Nume de gazdă suplimentare"
+    description: >-
+      Nume de gazdă separate prin virgulă, pe care un browser le poate folosi
+      și el pentru a ajunge la portul interfeței web, pe lângă adrese IP și
+      nume terminate în .local, .home.arpa sau .internal (mereu permise).
+      Necesar doar cu acel port activat, pentru un nume ca
+      homeassistant.fritz.box.
+network:
+  8080/tcp: "Interfață web (nu e necesară cu ingress)"

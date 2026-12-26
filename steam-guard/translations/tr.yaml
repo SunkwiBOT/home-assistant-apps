@@ -1,0 +1,27 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Sunucu parolası"
+    description: >-
+      Zorunlu, 12 karakter veya daha fazla. Uygulamanın sayfasını açar.
+      Uygulamanın içinde seçtiğiniz ve kimlik doğrulayıcılarınızı şifreleyen
+      kasa parolası değildir: iki farklı parola kullanın. "Ingress için
+      şifreyi atla" açıkken bunu yalnızca isteğe bağlı web arayüzü bağlantı
+      noktası sorar.
+  SGD_INGRESS_TRUST:
+    name: "Ingress için şifreyi atla"
+    description: >-
+      Açık: Home Assistant'ın ingress'i üzerinden açılan sayfa (kenar
+      çubuğundaki giriş, veya "Web Arayüzünü Aç") sunucu parolasını sormaz,
+      çünkü Home Assistant'ta zaten oturum açtınız. Kasa parolası yine
+      sorulur. Varsayılan olarak kapalı. İsteğe bağlı web arayüzü bağlantı
+      noktasına asla uygulanmaz.
+  SGD_ALLOWED_HOSTS:
+    name: "Ek ana bilgisayar adları"
+    description: >-
+      Bir tarayıcının IP adreslerine ve .local, .home.arpa veya .internal ile
+      biten adlara (her zaman izinli) ek olarak web arayüzü bağlantı noktasına
+      da ulaşabileceği, virgülle ayrılmış ana bilgisayar adları. Yalnızca bu
+      bağlantı noktası açıkken, homeassistant.fritz.box gibi bir ad için
+      gereklidir.
+network:
+  8080/tcp: "Web arayüzü (ingress ile gerekli değil)"

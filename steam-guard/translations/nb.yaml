@@ -1,0 +1,26 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Serverpassord"
+    description: >-
+      Påkrevd, 12 tegn eller flere. Åpner appens side. Det er ikke
+      hvelvpassordet, som du velger i selve appen og som krypterer
+      autentisatorene dine: bruk to forskjellige. Med "Hopp over passord for
+      ingress" på er det bare den valgfrie webgrensesnitt-porten som spør om
+      det.
+  SGD_INGRESS_TRUST:
+    name: "Hopp over passord for ingress"
+    description: >-
+      På: siden som åpnes via Home Assistants ingress (oppføringen i
+      sidepanelet, eller "Åpne nettgrensesnitt") spør ikke om serverpassordet,
+      siden du allerede er logget inn i Home Assistant. Hvelvpassordet kreves
+      fortsatt. Av som standard. Gjelder aldri den valgfrie
+      webgrensesnitt-porten.
+  SGD_ALLOWED_HOSTS:
+    name: "Ekstra vertsnavn"
+    description: >-
+      Kommaseparerte vertsnavn som en nettleser også kan nå
+      webgrensesnitt-porten på, i tillegg til IP-adresser og navn som slutter
+      på .local, .home.arpa eller .internal (alltid tillatt). Bare nødvendig
+      med den porten slått på, for et navn som homeassistant.fritz.box.
+network:
+  8080/tcp: "Webgrensesnitt (ikke nødvendig med ingress)"

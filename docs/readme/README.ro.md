@@ -43,10 +43,12 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/twitch-miner/main/docs/media/en/home-assistant.avif" alt="Twitch Miner: intrarea din bara laterală în Home Assistant, apoi panoul său">
   <img src="https://raw.githubusercontent.com/SunkwiBOT/kick-miner/main/docs/media/en/home-assistant.avif" alt="Kick Miner: intrarea din bara laterală în Home Assistant, apoi panoul său">
+  <img src="https://raw.githubusercontent.com/SunkwiBOT/steam-guard-desktop/main/docs/media/en/home-assistant.avif" alt="Steam Guard Desktop: seiful deblocat în bara laterală Home Assistant, apoi aceleași coduri pe un telefon">
 </p>
 
-Aplicații Home Assistant pentru [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner) și
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner).
+Aplicații Home Assistant pentru [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner),
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner) și
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop).
 
 ## Adaugă depozitul
 
@@ -63,14 +65,14 @@ Aplicațiile de mai jos apar apoi în magazin, sub numele acestui depozit.
 
 ## Ce aplicație?
 
-| Twitch Miner sau Kick Miner rulează… | Instalează |
+| Vrei… | Instalează |
 |---|---|
-| chiar pe Home Assistant | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
-| pe altă mașină (NAS, PC, server) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| Twitch Miner sau Kick Miner, chiar pe Home Assistant | <img src="../../twitch-miner/icon.png" width="20" height="20" alt=""> **Twitch Miner** / <img src="../../kick-miner/icon.png" width="20" height="20" alt=""> **Kick Miner** |
+| Twitch Miner sau Kick Miner, deja pe altă mașină (NAS, PC, server) | <img src="../../twitch-miner-proxy/icon.png" width="20" height="20" alt=""> **Twitch Miner Proxy** / <img src="../../kick-miner-proxy/icon.png" width="20" height="20" alt=""> **Kick Miner Proxy** |
+| codurile și confirmările tale Steam Guard | <img src="../../steam-guard/icon.png" width="20" height="20" alt=""> **Steam Guard Desktop** |
 
-Fiecare aplicație arată panoul complet Twitch Miner sau Kick Miner în interiorul Home
-Assistant, din bara laterală, live, și de oriunde este accesibil Home Assistant
-însuși.
+Fiecare aplicație își arată interfața completă în interiorul Home Assistant, din bara laterală,
+live, și de oriunde este accesibil Home Assistant însuși.
 
 ## Aplicații
 
@@ -98,8 +100,15 @@ Afișează un [Kick Miner](https://github.com/SunkwiBOT/kick-miner) care deja ru
 
 [Documentație](../../kick-miner-proxy/DOCS.md) · [Changelog](../../kick-miner-proxy/CHANGELOG.md)
 
+### <img src="../../steam-guard/icon.png" width="32" height="32" alt=""> [Steam Guard Desktop](../../steam-guard/)
+
+Codurile tale Steam Guard, schimburile și confirmările de pe piață, pentru toate conturile tale, în Home Assistant.
+
+[Documentație](../../steam-guard/DOCS.md) · [Changelog](../../steam-guard/CHANGELOG.md)
+
 ## Asistență
 
 Raportează o problemă în depozitul propriu al aplicației:
 [Twitch Miner](https://github.com/SunkwiBOT/twitch-miner/issues) ·
-[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues).
+[Kick Miner](https://github.com/SunkwiBOT/kick-miner/issues) ·
+[Steam Guard Desktop](https://github.com/SunkwiBOT/steam-guard-desktop/issues).

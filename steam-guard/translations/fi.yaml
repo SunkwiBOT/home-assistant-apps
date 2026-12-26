@@ -1,0 +1,25 @@
+configuration:
+  SGD_PASSWORD:
+    name: "Palvelimen salasana"
+    description: >-
+      Pakollinen, vähintään 12 merkkiä. Avaa sovelluksen sivun. Se ei ole
+      holvin salasana, jonka valitset itse sovelluksessa ja joka salaa
+      todentajasi: käytä kahta eri salasanaa. Kun "Ohita salasana ingressille"
+      on päällä, sitä kysyy enää vain valinnainen hallintapaneelin portti.
+  SGD_INGRESS_TRUST:
+    name: "Ohita salasana ingressille"
+    description: >-
+      Päällä: Home Assistantin ingressin kautta avattu sivu (sivupalkin kohta
+      tai "Avaa Web-käyttöliittymä") ei kysy palvelimen salasanaa, koska olet
+      jo kirjautunut Home Assistantiin. Holvin salasanaa kysytään edelleen.
+      Pois päältä oletuksena. Ei koskaan koske valinnaista hallintapaneelin
+      porttia.
+  SGD_ALLOWED_HOSTS:
+    name: "Lisähostnimet"
+    description: >-
+      Pilkuilla erotetut hostnimet, joiden kautta selain voi myös tavoittaa
+      hallintapaneelin portin, IP-osoitteiden sekä .local-, .home.arpa- tai
+      .internal-päätteisten nimien lisäksi (aina sallittu). Tarvitaan vain,
+      kun kyseinen portti on päällä, nimelle kuten homeassistant.fritz.box.
+network:
+  8080/tcp: "Hallintapaneeli (ei tarvita ingressin kanssa)"

@@ -1,16 +1,18 @@
 #!/usr/bin/env bash
-# Bumps a miner app (and its proxy, when it has pending app-only
+# Bumps an app (and its proxy, when it has one with pending app-only
 # changes) to a released version: config.yaml, the Dockerfile's base image,
-# and CHANGELOG.md. Run from a miner's own release workflow, once its image
-# is published, against a checkout of this repository.
+# and CHANGELOG.md. Run from the project's own release workflow, once its
+# image is published, against a checkout of this repository.
 set -euo pipefail
 
 usage() {
   cat >&2 <<'USAGE'
 usage: release.sh <twitch|kick> <version> [notes-file]
+       release.sh steam-guard <version> <digest> [notes-file]
 
-Bumps the miner app in this repository to <version> and prepends the
-release notes to its CHANGELOG.md. The proxy app is bumped too, but only
+Bumps the app in this repository to <version> and prepends the release
+notes to its CHANGELOG.md. <digest> (sha256:...) is the one of the published
+image, pinned in the Dockerfile. A miner's proxy app is bumped too, but only
 when its own "## Unreleased" section has content; that content becomes its
 whole changelog entry. Notes are read from <notes-file>, or from stdin when
 omitted or "-". Rerunning for a version already released changes nothing.
@@ -22,17 +24,37 @@ if [ "$#" -lt 2 ]; then
   exit 1
 fi
 
-miner="$1"
+project="$1"
 version="$2"
-notes_file="${3:--}"
+shift 2
+digest=""
 
-case "$miner" in
-  twitch | kick) ;;
+case "$project" in
+  twitch | kick)
+    app="${project}-miner"
+    image="$app"
+    proxy="${app}-proxy"
+    ;;
+  steam-guard)
+    app="steam-guard"
+    image="steam-guard-desktop"
+    proxy=""
+    digest="${1:-}"
+
+    if ! [[ "$digest" =~ ^sha256:[0-9a-f]{64}$ ]]; then
+      echo "::error::'$digest' is not an image digest (expected sha256:<64 hex digits>)" >&2
+      exit 1
+    fi
+
+    shift
+    ;;
   *)
-    echo "::error::unknown miner '$miner' (expected twitch or kick)" >&2
+    echo "::error::unknown project '$project' (expected twitch, kick or steam-guard)" >&2
     exit 1
     ;;
 esac
+
+notes_file="${1:--}"
 
 if ! [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
   echo "::error::'$version' is not a version (expected X.Y.Z)" >&2
@@ -46,9 +68,7 @@ else
 fi
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-image="${miner}-miner"
-miner_dir="$repo_root/${miner}-miner"
-proxy_dir="$repo_root/${miner}-miner-proxy"
+app_dir="$repo_root/$app"
 
 set_config_version() {
   local file="$1"
@@ -59,9 +79,10 @@ set_config_version() {
 
 set_dockerfile_version() {
   local file="$1"
-  grep -qE "^FROM ghcr\.io/sunkwibot/${image}:[0-9]+\.[0-9]+\.[0-9]+\$" "$file" \
+  local current="^FROM ghcr\.io/sunkwibot/${image}:[0-9]+\.[0-9]+\.[0-9]+(@sha256:[0-9a-f]{64})?\$"
+  grep -qE "$current" "$file" \
     || { echo "::error::$file has no FROM line to bump for $image" >&2; exit 1; }
-  sed -i -E "s|^FROM ghcr\.io/sunkwibot/${image}:[0-9]+\.[0-9]+\.[0-9]+\$|FROM ghcr.io/sunkwibot/${image}:${version}|" "$file"
+  sed -i -E "s|$current|FROM ghcr.io/sunkwibot/${image}:${version}${digest:+@$digest}|" "$file"
 }
 
 # ! Keep a Changelog text handling (demoting headings, splitting out an
@@ -153,24 +174,27 @@ raise SystemExit(0 if body.strip() else 1)
 PYEOF
 }
 
-changed_paths=("${miner}-miner/config.yaml" "${miner}-miner/Dockerfile" "${miner}-miner/CHANGELOG.md")
+changed_paths=("$app/config.yaml" "$app/Dockerfile" "$app/CHANGELOG.md")
 
-echo "::group::${miner}-miner"
-set_config_version "$miner_dir/config.yaml"
-set_dockerfile_version "$miner_dir/Dockerfile"
-update_changelog "$miner_dir/CHANGELOG.md" "$notes"
+echo "::group::$app"
+set_config_version "$app_dir/config.yaml"
+set_dockerfile_version "$app_dir/Dockerfile"
+update_changelog "$app_dir/CHANGELOG.md" "$notes"
 echo "::endgroup::"
 
-apps="${miner}-miner"
-if has_unreleased_content "$proxy_dir/CHANGELOG.md"; then
-  echo "::group::${miner}-miner-proxy"
-  set_config_version "$proxy_dir/config.yaml"
-  update_changelog "$proxy_dir/CHANGELOG.md" ""
-  changed_paths+=("${miner}-miner-proxy/config.yaml" "${miner}-miner-proxy/CHANGELOG.md")
-  apps="${apps},${miner}-miner-proxy"
-  echo "::endgroup::"
-else
-  echo "::notice::${miner}-miner-proxy has no pending app changes, skipping its release"
+apps="$app"
+if [ -n "$proxy" ]; then
+  proxy_dir="$repo_root/$proxy"
+  if has_unreleased_content "$proxy_dir/CHANGELOG.md"; then
+    echo "::group::$proxy"
+    set_config_version "$proxy_dir/config.yaml"
+    update_changelog "$proxy_dir/CHANGELOG.md" ""
+    changed_paths+=("$proxy/config.yaml" "$proxy/CHANGELOG.md")
+    apps="$apps,$proxy"
+    echo "::endgroup::"
+  else
+    echo "::notice::$proxy has no pending app changes, skipping its release"
+  fi
 fi
 
 git -C "$repo_root" add -- "${changed_paths[@]}"
