@@ -3,6 +3,32 @@
 All notable changes to this app are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/).
 
+## 2.3.0
+
+### New
+- A campaign about to be missed goes first when the others can still finish after it. The option, on by default, is under “Then, order by”.
+- Leave the channel an account watches with “Change”, on its overview: for 30 minutes, or for good with “Never watch this channel”.
+- A watch streak is saved after a missed stream, with a clip or the replay, within the 24 hours Twitch gives. A channel can also be watched “Only for the watch streak”.
+- A “Summary of the day”: one message at the hour you choose, with what your accounts earned and what needs you, as a picture or as text.
+- Notifications on your phone through ntfy, an app that needs no account.
+- The desktop app keeps the computer awake while an account farms. The screen can still turn off.
+- On a server, you choose the dashboard's password in your browser, the first time you open it. `MINER_PASSWORD` still works.
+- The virtual strategies of every channel are in one tab, the best one first.
+- Two new ways to choose a channel: one you follow first for a Drop, and the rule “Channel points balance” in the “Watch order”.
+- Twitch quests of one category, such as Minecraft's, are farmed on the channels that offer them.
+- A picture for each account, drawn at random, beside its nickname.
+
+### Improved
+- Twitch Miner is now under the AGPL-3.0 licence. The version number at the bottom of the menu opens the source of the version you run.
+
+### Fixed
+- When two campaigns give the same reward, both are farmed. A claim that Twitch shows late is no longer announced as failed.
+- A watch streak already paid is no longer watched for again, after a restart for instance.
+- A channel whose channel points are off no longer keeps a place, and a renamed channel keeps its place and its options. A channel kept for when no other is live is watched again when the others cannot be.
+- Buttons and names are no longer cut on phones, and the top bar stays on one line on a laptop.
+
+If you wrote your own script for the local API: `SET_ACCOUNT_SETTINGS` and `SET_GLOBAL_SETTINGS` have new required fields (`rescue_ending`, `followed_first`, `balance_priority`, `balance_order`, `exclusions.channels`, `save_streak`, `streak_only`, `keep_awake`, `notifications.ntfy`, `notifications.summary`), and `CLAIM_DROP` can answer `202` while Twitch has not delivered the reward yet. Nobody else has anything to do.
+
 ## 2.2.0
 
 ### New
