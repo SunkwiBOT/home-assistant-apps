@@ -147,11 +147,10 @@ not trust.
 
 ## Adding an account
 
-**Add with Miner Connect** (one click) needs HTTPS all the way to the miner: through this
-proxy, the hop from Home Assistant to the miner is the **Miner address** you set, so with a
-plain `http://` address the miner refuses it and the dashboard says so; copy the token with
-**Copy** in Miner Connect and paste it instead. Opening that miner's own `https://` address
-directly gives one click.
+**Add an account** takes the token of your kick.com account, which the Account Token extension
+shows with **Copy**. Through this proxy, the hop from Home Assistant to the miner is the
+**Miner address** you set: with a plain `http://` address on another machine, the token you paste
+crosses your network readable by anyone on it. Use the miner's own `https://` address then.
 
 ## Live updates
 

@@ -22,16 +22,16 @@ about the app in the [project's own README](https://github.com/SunkwiBOT/kick-mi
 4. Add your first account from the dashboard, the same way as the
    [desktop app or the Docker image](https://github.com/SunkwiBOT/kick-miner).
 
-## Add an account in one click (Miner Connect)
+## Add an account
 
-With Home Assistant served over **HTTPS** (its own certificate, a reverse proxy, Home
-Assistant Cloud), **Add an account** › **Add with Miner Connect** works from this app's
-page: the [Miner Connect](https://github.com/SunkwiBOT/kick-miner/blob/main/docs/MINER-CONNECT.md)
-extension sends the kick.com account through Home Assistant itself, with the browser's own
-Home Assistant session, to this app only, and only for the Home Assistant user who opened it.
-Over plain HTTP (`http://homeassistant.local:8123`), the account would cross your network
-readable by anyone on it: the dashboard offers the paste only, and Miner Connect shows the
-token, hidden until you ask, with **Copy**.
+**Add an account** takes the token of your kick.com account. The
+[Account Token](https://github.com/SunkwiBOT/kick-miner/blob/main/docs/ACCOUNT-TOKEN.md)
+extension shows it, hidden until you ask, with **Copy**: open kick.com, signed in, click the
+extension, then paste the token in the dashboard. Cookie-Editor copies it too.
+
+Over plain HTTP (`http://homeassistant.local:8123`), what you paste crosses your network readable
+by anyone on it: open Home Assistant over **HTTPS** (its own certificate, a reverse proxy, Home
+Assistant Cloud) to add an account.
 
 ## Connect the Home Assistant integration
 
