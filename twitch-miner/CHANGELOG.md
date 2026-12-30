@@ -3,6 +3,22 @@
 All notable changes to this app are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/).
 
+## 2.4.1
+
+### New
+- Beside a channel's balance, the name that channel gave its channel points (Kappas, for instance), in your lists, the overview, the bets and the notifications.
+
+### Improved
+- The rows of your channels' list are almost half as tall, and those of the priority categories are thinner too, so more fit on the screen. On a touch screen, their buttons stay large.
+- The arrows and the grip that move a row have no dark box around them any more: the picture behind the row starts after them. The buttons on the right have none either.
+- The figures of a channel's row say what they are when you hover, focus or tap them: the balance, what was earned since the app started, the viewers and the watch streak.
+
+### Fixed
+- A Twitch quest that gives an item, such as Minecraft's, is no longer called a badge: it now says “Quests”, on the overview, the Home page and in the Journal. Lines already in the Journal keep “Badges”. “Farm badges” is now “Farm badges & quests”, as it turns both on.
+- On an account with a very long history, Twitch can refuse the whole Drops inventory for hours. Twitch Miner now asks for its running campaigns one by one, and farms and claims those Twitch answers for. If Twitch answers for none, it goes on with the last inventory this version read, even after a restart, and says when that was. Without one, no Drop is farmed until Twitch gives it. Finished Drops whose publisher account is not linked wait for the link, as usual; while Twitch refuses the inventory, they can take a few hours to be claimed once you link it.
+- On a Mac, remote access now also looks for `cloudflared` and Tailscale where Homebrew, MacPorts and the Tailscale app put them. Opened from the Finder, the app used to say they were not installed.
+- If you had v2.4.0, since withdrawn: on an account whose inventory Twitch refuses, it kept claiming Drops whose publisher account is not linked, warned about each one, and stopped watching for minutes. This is fixed.
+
 ## 2.3.0
 
 ### New
