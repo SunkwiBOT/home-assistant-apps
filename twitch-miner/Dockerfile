@@ -1,5 +1,5 @@
 # ! Must equal config.yaml's version.
-FROM ghcr.io/sunkwibot/twitch-miner:2.4.0
+FROM ghcr.io/sunkwibot/twitch-miner:2.3.0
 
 # ! Supervisor mounts /data as root; the app container is the boundary.
 USER 0:0
