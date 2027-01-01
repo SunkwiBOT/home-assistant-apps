@@ -62,6 +62,6 @@
 
 Tämä sovellus ajaa samaa palvelinta ja web-hallintapaneelia kuin [Docker-image](https://github.com/SunkwiBOT/twitch-miner#docker), näytettynä Home Assistantin sisällä [ingressin](https://contributors.home-assistant.io/apps/guides/ingress/) kautta: avaa se sivupalkista, tai sovelluksen omalta sivulta **Avaa web-käyttöliittymä** -painikkeella.
 
-Jokainen tili käyttää noin 3 Mt muistia ja lähes ei lainkaan suoritinta, joten se pyörii mukavasti Home Assistantin vieressä, myös Raspberry Pissä.
+Kevyt: alle 100 Mt RAM-muistia ja lähes ei lainkaan suoritinta, joten se pyörii mukavasti Home Assistantin vieressä, myös Raspberry Pissä.
 
 Katso [dokumentaatio](../../DOCS.md) asennusta, jokaista asetusta ja tunnettuja rajoituksia varten.

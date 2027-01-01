@@ -62,6 +62,6 @@
 
 Ez az alkalmazás ugyanazt a szervert és webes irányítópultot futtatja, mint a [Docker image](https://github.com/SunkwiBOT/twitch-miner#docker), a Home Assistanton belül megjelenítve [ingress](https://contributors.home-assistant.io/apps/guides/ingress/) útján: nyisd meg az oldalsávból, vagy az alkalmazás saját oldaláról a **Webes felület megnyitása** gombbal.
 
-Minden fiók kb. 3 MB memóriát használ és szinte semennyi CPU-t, így kényelmesen fut a Home Assistant mellett, akár Raspberry Pi-n is.
+Kis erőforrásigény: 100 MB RAM alatt, és szinte semennyi CPU, így kényelmesen fut a Home Assistant mellett, akár Raspberry Pi-n is.
 
 Lásd a [dokumentációt](../../DOCS.md) a beállításhoz, minden opcióhoz és az ismert korlátokhoz.

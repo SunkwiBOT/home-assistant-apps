@@ -62,6 +62,6 @@
 
 แอปนี้รันเซิร์ฟเวอร์และแดชบอร์ดเว็บแบบเดียวกับ [อิมเมจ Docker](https://github.com/SunkwiBOT/twitch-miner#docker) ซึ่งแสดงอยู่ภายใน Home Assistant ผ่าน [ingress](https://contributors.home-assistant.io/apps/guides/ingress/) เปิดได้จากแถบด้านข้าง หรือจากหน้าของแอปเองด้วย **เปิด Web UI**
 
-แต่ละบัญชีใช้หน่วยความจำประมาณ 3 MB และแทบไม่ใช้ CPU เลย จึงทำงานได้อย่างสบายควบคู่ไปกับ Home Assistant เอง รวมถึงบน Raspberry Pi
+เบาเครื่อง: ใช้ RAM ไม่ถึง 100 MB และแทบไม่ใช้ CPU เลย จึงทำงานได้อย่างสบายควบคู่ไปกับ Home Assistant เอง รวมถึงบน Raspberry Pi
 
 ดู[เอกสาร](../../DOCS.md)สำหรับการตั้งค่า ตัวเลือกทั้งหมด และข้อจำกัดที่ทราบ

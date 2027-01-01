@@ -62,6 +62,6 @@
 
 이 앱은 [Docker 이미지](https://github.com/SunkwiBOT/twitch-miner#docker)와 동일한 서버와 웹 대시보드를 실행하며, [ingress](https://contributors.home-assistant.io/apps/guides/ingress/)를 통해 Home Assistant 안에 표시돼요: 사이드바에서 열거나, 앱 자체 페이지의 **웹 UI 열기**로 여세요.
 
-각 계정은 메모리 약 3MB, CPU는 거의 쓰지 않아서 Raspberry Pi를 포함해 Home Assistant 자체 옆에서 편안하게 돌아가요.
+가벼워요: RAM 100 MB 미만, CPU는 거의 쓰지 않아서 Raspberry Pi를 포함해 Home Assistant 자체 옆에서 편안하게 돌아가요.
 
 설정, 모든 옵션, 알려진 제한 사항은 [문서](../../DOCS.md)를 참고하세요.

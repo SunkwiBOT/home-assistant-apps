@@ -62,6 +62,6 @@
 
 Esta aplicación ejecuta el mismo servidor y panel web que la [imagen de Docker](https://github.com/SunkwiBOT/twitch-miner#docker), mostrado dentro de Home Assistant mediante [ingress](https://contributors.home-assistant.io/apps/guides/ingress/): ábrelo desde la barra lateral, o desde la propia página de la aplicación con **Abrir interfaz web**.
 
-Cada cuenta usa unos 3 MB de memoria y casi nada de CPU, así que funciona cómodamente junto al propio Home Assistant, incluso en una Raspberry Pi.
+Ligero: menos de 100 MB de RAM y casi nada de CPU, así que funciona cómodamente junto al propio Home Assistant, incluso en una Raspberry Pi.
 
 Consulta la [documentación](../../DOCS.md) para la instalación, cada opción y las limitaciones conocidas.

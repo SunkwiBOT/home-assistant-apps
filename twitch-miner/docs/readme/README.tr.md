@@ -62,6 +62,6 @@
 
 Bu uygulama, [Docker imajı](https://github.com/SunkwiBOT/twitch-miner#docker) ile aynı sunucuyu ve web panelini çalıştırır; Home Assistant içinde [ingress](https://contributors.home-assistant.io/apps/guides/ingress/) üzerinden gösterilir: kenar çubuğundan veya uygulamanın kendi sayfasından **Web Arayüzünü Aç** ile açın.
 
-Her hesap yaklaşık 3 MB bellek ve neredeyse hiç CPU kullanır, bu yüzden Raspberry Pi dahil Home Assistant'ın kendisinin yanında rahatça çalışır.
+Hafif: 100 MB'ın altında RAM, neredeyse hiç CPU. Bu yüzden Raspberry Pi dahil Home Assistant'ın kendisinin yanında rahatça çalışır.
 
 Kurulum, her seçenek ve bilinen sınırlamalar için [dokümantasyona](../../DOCS.md) bakın.

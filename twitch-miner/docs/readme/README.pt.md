@@ -62,6 +62,6 @@
 
 Esta app executa o mesmo servidor e painel web que a [imagem Docker](https://github.com/SunkwiBOT/twitch-miner#docker), apresentado dentro do Home Assistant através do [ingress](https://contributors.home-assistant.io/apps/guides/ingress/): abra-o a partir da barra lateral, ou a partir da própria página da app com **Abrir interface web**.
 
-Cada conta usa cerca de 3 MB de memória e quase nenhum CPU, pelo que corre confortavelmente ao lado do próprio Home Assistant, inclusive num Raspberry Pi.
+Leve: menos de 100 MB de RAM e quase nenhum CPU, pelo que corre confortavelmente ao lado do próprio Home Assistant, inclusive num Raspberry Pi.
 
 Consulte a [documentação](../../DOCS.md) para a configuração, cada opção e limitações conhecidas.

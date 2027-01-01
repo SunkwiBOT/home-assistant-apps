@@ -62,6 +62,6 @@
 
 Aplikasi ini menjalankan server dan dasbor web yang sama seperti [image Docker](https://github.com/SunkwiBOT/twitch-miner#docker), ditampilkan di dalam Home Assistant lewat [ingress](https://contributors.home-assistant.io/apps/guides/ingress/): buka dari bilah sisi, atau dari halaman aplikasi sendiri dengan **Buka Web UI**.
 
-Setiap akun memakai sekitar 3 MB memori dan nyaris tanpa CPU, jadi berjalan nyaman di samping Home Assistant itu sendiri, termasuk di Raspberry Pi.
+Ringan: di bawah 100 MB RAM dan nyaris tanpa CPU, jadi berjalan nyaman di samping Home Assistant itu sendiri, termasuk di Raspberry Pi.
 
 Lihat [dokumentasi](../../DOCS.md) untuk penyiapan, setiap opsi, dan batasan yang diketahui.

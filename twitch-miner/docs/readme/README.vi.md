@@ -62,6 +62,6 @@
 
 Ứng dụng này chạy cùng máy chủ và bảng điều khiển web như [image Docker](https://github.com/SunkwiBOT/twitch-miner#docker), được hiển thị bên trong Home Assistant qua [ingress](https://contributors.home-assistant.io/apps/guides/ingress/): mở từ thanh bên, hoặc từ trang riêng của ứng dụng bằng **Mở giao diện web**.
 
-Mỗi tài khoản dùng khoảng 3 MB bộ nhớ và gần như không dùng CPU, nên chạy thoải mái bên cạnh chính Home Assistant, kể cả trên Raspberry Pi.
+Nhẹ: dưới 100 MB RAM và gần như không dùng CPU, nên chạy thoải mái bên cạnh chính Home Assistant, kể cả trên Raspberry Pi.
 
 Xem [tài liệu](../../DOCS.md) để biết cách cài đặt, từng tùy chọn và các giới hạn đã biết.

@@ -62,6 +62,6 @@
 
 这个应用运行与 [Docker 镜像](https://github.com/SunkwiBOT/twitch-miner#docker) 相同的服务器和网页仪表盘，通过 [ingress](https://contributors.home-assistant.io/apps/guides/ingress/) 显示在 Home Assistant 内：从侧边栏打开，或在应用自己的页面上点击**打开网页界面**。
 
-每个账号大约使用 3 MB 内存，几乎不占用 CPU，因此可以和 Home Assistant 本身舒适地一起运行，包括在树莓派上。
+轻量：内存占用低于 100 MB，几乎不占用 CPU，因此可以和 Home Assistant 本身舒适地一起运行，包括在树莓派上。
 
 安装、每个选项和已知限制请参阅[文档](../../DOCS.md)。
