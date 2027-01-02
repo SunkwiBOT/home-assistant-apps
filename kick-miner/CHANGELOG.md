@@ -3,6 +3,53 @@
 All notable changes to this app are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/).
 
+## 1.4.0
+
+### New
+- **Betting strategies**, in a new “Bets” tab: each has a name, settings and channels, and is virtual or real as you choose.
+- Your bets do not change: channels with the same settings now share a strategy.
+- A history of each strategy's bets, real and virtual apart, with what was won or lost. It can be exported.
+- Virtual strategies show their starting balance beside their virtual balance.
+- **Accepted titles**: a strategy can bet on the outcome with any of several titles. Each one “equals” the whole title, or is a word it “contains”; a click changes it, or turns it off without losing it.
+- “Add a list” adds the titles of your other strategies, on any account, and two ready lists, yes and no in many languages.
+- A field says at once whether an outcome's title is accepted, and by which title.
+- “Only predictions whose title contains” takes several texts: any one is enough.
+- In your own notification messages, new variables for the bets: `%result%`, `%result_icon%` (🟢, 🔴 or ⚪), `%profit%`, `%stake%`, `%outcome%` and `%odds%`. The preview shows a bet won, lost and refunded.
+- “No bet when nobody has staked on another side” is now an option of every strategy, on by default. Turned off, the bet is placed all the same.
+- A stake can be a fraction of a percent, such as 0.5%, in every strategy, real or virtual.
+- In a strategy's history, “No bet” counts its predictions without a bet by reason.
+- The JSON export of the bets also holds these counts and the settings that decided each bet.
+- **Move your accounts to another computer**: the export can include their sign-in, which a password can protect.
+- The summary of the day can come as one message per account, and can include your virtual bets.
+- The prediction history can leave out the channels you choose.
+
+### Improved
+- The app asks, and names the accounts, before a copy or an import turns on real bets on accounts you already have.
+- A channel stopped at its loss limit stays stopped until you turn betting back on.
+- In the Journal, repeated lines are one line with a count, such as ×12.
+- The window of a campaign says why an account does not have it.
+- The Journal shows every recorded prediction, even without a bet.
+- One bar saves your changes on every page, and the lists of accounts or channels to tick have a search.
+- The rows of your channels' list are almost half as tall.
+- A channel's figures say what they are when you hover or tap them.
+- **The channel watched for XP** is now a live channel of your list, else one the account follows, else one of the most viewed. It was the most viewed one as soon as your list had none. A better one takes its place when it goes live.
+- **Tickets**, our Discord ticket bot, is linked to [its site](https://tickets.sunkwi.com) wherever the app names it.
+- The Home page and the Journal say why a channel is watched for XP, and where it comes from.
+- When no outcome has exactly your title, accents, emoji and end punctuation no longer count: `Yes` then also takes `YES!! ✅`. This holds for the bets you already have. Accents no longer count either in the text a prediction's title must contain.
+- If several outcomes have an accepted title, no bet is placed, and the Journal says so.
+- In your own messages, a part whose variable is empty is left out with its words: `Stake: 500 · Odds:` reads `Stake: 500`.
+
+### Fixed
+- When Kick stops giving the Drops inventory, the account says when it was last read.
+- On a Mac, remote access finds `cloudflared` and Tailscale where Homebrew, MacPorts and the Tailscale app put them.
+- A place that watches a channel for XP is no longer counted as free, and the tip about free places says so.
+- On Windows, installing a new version over an older one no longer turns off the start with the computer.
+- On Windows, the save window opens in your Downloads folder, no longer in a Windows system folder.
+- The name of an exported file holds today's date in your time zone.
+- On Windows, a password field shows one eye, no longer two.
+
+If you wrote your own script for the local API: `SET_ACCOUNT_SETTINGS`, `SET_GLOBAL_SETTINGS`, `RESTART_VIRTUAL_STRATEGY` and what you read of the bets changed, as [its page](https://github.com/SunkwiBOT/kick-miner/blob/main/docs/LOCAL-API.md#what-changed-for-scripts) explains. Nobody else has anything to do.
+
 ## 1.3.0
 
 ### New
